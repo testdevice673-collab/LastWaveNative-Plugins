@@ -3,14 +3,23 @@
     "id": "cupertino-music",
     "name": "Cupertino Music",
     "author": "testdevice673",
-    "version": "1.0",
-    "description": "A clean Apple Music-inspired skin featuring OLED dark mode, a crisp light mode, glassmorphic surfaces, blurred artwork backgrounds, and bold synced lyrics.",
+    "version": "1.1",
+    "description": "A 1:1 Apple Music-inspired UI featuring the signature Now Playing screen, blurred artwork backdrop, built-in volume slider, Lossless badge, bold synced lyrics, Playing Next queue, and iOS-style Home and Library pages.",
     "preview": "https://raw.githubusercontent.com/Clash-Projects/LastWaveNative-Plugins/main/skins/cupertino-music/preview.png",
-    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.0-5e297b2dcf03.lwp",
-    "sha256": "5e297b2dcf0312ec183a522ffb3bb7a7f40aaf962adf3a230f90206233ab8161",
-    "size": 2992722,
+    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.1-456a7cf07898.lwp",
+    "sha256": "456a7cf078989097e4d3fb880c4b79aad9c85998bc274d0cad2a3ec8a99a3df3",
+    "size": 2994719,
     "format": 1,
-    "code": false
+    "code": false,
+    "versions": [
+      {
+        "version": "1.0",
+        "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.0-5e297b2dcf03.lwp",
+        "sha256": "5e297b2dcf0312ec183a522ffb3bb7a7f40aaf962adf3a230f90206233ab8161",
+        "size": 2992722,
+        "format": 1
+      }
+    ]
   },
   {
     "id": "misprint",
