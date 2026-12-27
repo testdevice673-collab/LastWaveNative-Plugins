@@ -3,8 +3,8 @@
  "id": "cupertino-music",
  "name": "Cupertino Music",
  "author": "testdevice673",
- "version": "1.2",
- "description": "A 1:1 Apple Music UI for Android with translucent frosted controls, rounded artwork, flat scrubber, Lossless pill, bold synced lyrics, Playing Next queue, and Apple Music Home & Library layouts.",
+ "version": "1.3",
+ "description": "1:1 iOS 26 Apple Music Liquid Glass UI with Inter typography, floating glass pill bars, customizable Liquid Glass intensity, cover-tinted playlists & albums, and the iOS Now Playing screen.",
  "preview": "preview.png",
  "theme": {
   "colors": {
@@ -15,11 +15,12 @@
    "muted": "#8E8E93",
    "accent": "#FA2D48",
    "onAccent": "#FFFFFF",
-   "line": "#38383A",
+   "line": "#2C2C2E",
    "error": "#FF453A"
   },
   "lyrics": {
    "style": "custom",
+   "font": "fonts/Inter-Bold.ttf",
    "weight": 700,
    "textSize": "$lyricsize",
    "align": "$lyricalign",
@@ -44,7 +45,7 @@
    "bounce": 0.12,
    "fade": 0.18,
    "subLineSize": 16,
-   "subLineColor": "#FA2D48"
+   "subLineColor": "#FFFFFF"
   },
   "queue": {
    "style": "custom",
@@ -54,20 +55,22 @@
    "coverCorner": 8,
    "numbers": false,
    "times": true,
+   "font": "fonts/Inter-Medium.ttf",
    "textSize": 15,
    "weight": 500,
    "color": "#FFFFFF",
    "muted": "#AEAEB2",
-   "current": "#FA2D48",
-   "currentBackground": "#2C2C2E",
-   "corner": 10,
+   "current": "#FFFFFF",
+   "currentBackground": "#26FFFFFF",
+   "corner": 12,
    "gap": 6
   },
   "corners": "default",
-  "cornerScale": 1,
+  "cornerScale": 1.15,
   "outline": 0,
+  "font": "fonts/Inter-Medium.ttf",
   "glass": true,
-  "coverTint": false,
+  "coverTint": true,
   "motion": "default"
  },
  "looks": {
@@ -75,20 +78,20 @@
   "pureBlack": true,
   "glass": true,
   "menuBlur": true,
-  "nowPlayingColors": false
+  "nowPlayingColors": true
  },
  "player": {
-  "name": "Apple Music",
+  "name": "iOS 26 Liquid Glass",
   "background": {
    "type": "artwork",
-   "blur": 90,
+   "blur": 95,
    "color": "#1C1C1E"
   },
   "foreground": "#FFFFFF",
-  "accent": "#FA2D48",
+  "accent": "#FFFFFF",
   "artwork": {
    "shape": "rounded",
-   "corner": 14,
+   "corner": 16,
    "size": 0.86
   },
   "pages": [
@@ -98,23 +101,31 @@
      "x": 0.5,
      "y": 0.5,
      "width": 0.86,
-     "height": 0.9,
-     "gap": 18,
+     "height": 0.92,
+     "gap": 14,
      "align": "center",
      "arrange": "center",
      "children": [
       {
+       "type": "stack",
+       "width": 0.11,
+       "height": 0.006,
+       "color": "#4DFFFFFF",
+       "corner": 10,
+       "action": "collapse"
+      },
+      {
        "type": "spacer",
-       "weight": 0.6
+       "weight": 0.45
       },
       {
        "type": "artwork",
        "width": 0.86,
-       "corner": 14
+       "corner": 16
       },
       {
        "type": "spacer",
-       "weight": 0.8
+       "weight": 0.75
       },
       {
        "type": "row",
@@ -132,6 +143,7 @@
            "type": "text",
            "text": "{title}",
            "textSize": 22,
+           "font": "fonts/Inter-Bold.ttf",
            "color": "#FFFFFF",
            "align": "start",
            "width": 1
@@ -139,7 +151,8 @@
           {
            "type": "text",
            "text": "{artist}",
-           "textSize": 19,
+           "textSize": 18,
+           "font": "fonts/Inter-Medium.ttf",
            "color": "#B3FFFFFF",
            "align": "start",
            "width": 1
@@ -148,7 +161,9 @@
         },
         {
          "type": "stack",
-         "color": "#29FFFFFF",
+         "color": "#26FFFFFF",
+         "borderWidth": 0.8,
+         "borderColor": "#33FFFFFF",
          "corner": 20,
          "padding": 8,
          "action": "like",
@@ -158,23 +173,25 @@
            "path": "M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.052
+           "width": 0.05
           }
          ]
         },
         {
          "type": "stack",
-         "color": "#29FFFFFF",
+         "color": "#26FFFFFF",
+         "borderWidth": 0.8,
+         "borderColor": "#33FFFFFF",
          "corner": 20,
          "padding": 8,
          "action": "menu",
          "children": [
           {
            "type": "vector",
-           "path": "M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
+           "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.052
+           "width": 0.05
           }
          ]
         }
@@ -183,7 +200,7 @@
       {
        "type": "column",
        "width": 1,
-       "gap": 8,
+       "gap": 7,
        "children": [
         {
          "type": "progress",
@@ -203,14 +220,17 @@
            "type": "time",
            "text": "{time}",
            "textSize": 12,
+           "font": "fonts/Inter-Medium.ttf",
            "color": "#99FFFFFF",
            "align": "start",
            "weight": 1
           },
           {
            "type": "stack",
-           "color": "#29FFFFFF",
-           "corner": 6,
+           "color": "#24FFFFFF",
+           "borderWidth": 0.6,
+           "borderColor": "#2EFFFFFF",
+           "corner": 8,
            "padding": 5,
            "action": "quality",
            "when": "quality",
@@ -219,6 +239,7 @@
              "type": "text",
              "text": "{quality}",
              "textSize": 11,
+             "font": "fonts/Inter-Bold.ttf",
              "color": "#E6FFFFFF"
             }
            ]
@@ -227,6 +248,7 @@
            "type": "time",
            "text": "{duration}",
            "textSize": 12,
+           "font": "fonts/Inter-Medium.ttf",
            "color": "#99FFFFFF",
            "align": "end",
            "weight": 1
@@ -237,7 +259,7 @@
       },
       {
        "type": "spacer",
-       "weight": 0.4
+       "weight": 0.35
       },
       {
        "type": "row",
@@ -255,7 +277,7 @@
            "path": "M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.115
+           "width": 0.11
           }
          ]
         },
@@ -270,7 +292,7 @@
            "path": "M8 5.14v14l11-7-11-7z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.15
+           "width": 0.145
           }
          ]
         },
@@ -285,7 +307,7 @@
            "path": "M6 4h4v16H6V4zm8 0h4v16h-4V4z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.15
+           "width": 0.145
           }
          ]
         },
@@ -299,7 +321,7 @@
            "path": "M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.115
+           "width": 0.11
           }
          ]
         }
@@ -307,11 +329,23 @@
       },
       {
        "type": "spacer",
-       "weight": 0.7
+       "weight": 0.35
+      },
+      {
+       "type": "volume",
+       "thickness": 7,
+       "color": "#E6FFFFFF",
+       "track": "#38FFFFFF",
+       "width": 1,
+       "when": "$volslider"
+      },
+      {
+       "type": "spacer",
+       "weight": 0.3
       },
       {
        "type": "row",
-       "width": 0.72,
+       "width": 0.82,
        "arrange": "evenly",
        "align": "center",
        "children": [
@@ -325,13 +359,23 @@
            "path": "M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12zM7 9h2v2H7V9zm4 0h2v2h-2V9zm4 0h2v2h-2V9z",
            "viewBox": "0 0 24 24",
            "color": "#CCFFFFFF",
-           "width": 0.068
+           "width": 0.065
           }
          ]
         },
         {
-         "type": "spacer",
-         "weight": 1
+         "type": "stack",
+         "padding": 10,
+         "action": "output",
+         "children": [
+          {
+           "type": "vector",
+           "path": "M6 22h12l-6-6-6 6zM21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h4v-2H3V5h18v12h-4v2h4c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z",
+           "viewBox": "0 0 24 24",
+           "color": "#CCFFFFFF",
+           "width": 0.065
+          }
+         ]
         },
         {
          "type": "stack",
@@ -343,7 +387,7 @@
            "path": "M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z",
            "viewBox": "0 0 24 24",
            "color": "#CCFFFFFF",
-           "width": 0.068
+           "width": 0.065
           }
          ]
         }
@@ -383,6 +427,7 @@
            "type": "text",
            "text": "{title}",
            "textSize": 17,
+           "font": "fonts/Inter-Bold.ttf",
            "color": "#FFFFFF",
            "align": "start",
            "width": 1
@@ -391,6 +436,7 @@
            "type": "text",
            "text": "{artist}",
            "textSize": 15,
+           "font": "fonts/Inter-Medium.ttf",
            "color": "#99FFFFFF",
            "align": "start",
            "width": 1
@@ -399,14 +445,16 @@
         },
         {
          "type": "stack",
-         "color": "#29FFFFFF",
+         "color": "#26FFFFFF",
+         "borderWidth": 0.8,
+         "borderColor": "#33FFFFFF",
          "corner": 20,
          "padding": 8,
          "action": "menu",
          "children": [
           {
            "type": "vector",
-           "path": "M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
+           "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
            "width": 0.048
@@ -521,6 +569,7 @@
            "type": "text",
            "text": "{title}",
            "textSize": 17,
+           "font": "fonts/Inter-Bold.ttf",
            "color": "#FFFFFF",
            "align": "start",
            "width": 1
@@ -529,6 +578,7 @@
            "type": "text",
            "text": "{artist}",
            "textSize": 15,
+           "font": "fonts/Inter-Medium.ttf",
            "color": "#99FFFFFF",
            "align": "start",
            "width": 1
@@ -547,14 +597,17 @@
          "type": "text",
          "text": "Playing Next",
          "textSize": 18,
+         "font": "fonts/Inter-Bold.ttf",
          "color": "#FFFFFF",
          "align": "start",
          "weight": 1
         },
         {
          "type": "stack",
-         "color": "#29FFFFFF",
-         "corner": 10,
+         "color": "#26FFFFFF",
+         "borderWidth": 0.8,
+         "borderColor": "#33FFFFFF",
+         "corner": 16,
          "padding": 8,
          "action": "shuffle",
          "children": [
@@ -569,8 +622,10 @@
         },
         {
          "type": "stack",
-         "color": "#29FFFFFF",
-         "corner": 10,
+         "color": "#26FFFFFF",
+         "borderWidth": 0.8,
+         "borderColor": "#33FFFFFF",
+         "corner": 16,
          "padding": 8,
          "action": "repeat",
          "children": [
@@ -597,56 +652,56 @@
   ]
  },
  "miniPlayer": {
-  "background": "#1C1C1E",
+  "background": "#CC1C1C1E",
   "foreground": "#FFFFFF",
-  "height": 60,
-  "margin": 10,
-  "corner": 14,
-  "borderWidth": 0,
-  "borderColor": "#38383A",
+  "height": 58,
+  "margin": 14,
+  "corner": 29,
+  "borderWidth": 1,
+  "borderColor": "#33FFFFFF",
   "artworkShape": "square",
   "previous": false,
   "progress": false
  },
  "navBar": {
-  "background": "#1C1C1E",
-  "borderWidth": 0,
-  "borderColor": "#38383A",
-  "corner": 0,
-  "margin": 0,
-  "height": 62,
+  "background": "#CC1C1C1E",
+  "borderWidth": 1,
+  "borderColor": "#33FFFFFF",
+  "corner": 32,
+  "margin": 14,
+  "height": 64,
   "labels": "always",
-  "iconSize": 24,
-  "ink": "#8E8E93",
+  "iconSize": 22,
+  "ink": "#AEAEB2",
   "active": "#FA2D48",
   "indicator": "none",
   "indicatorColor": "#FA2D48"
  },
  "sheet": {
-  "surface": "#1C1C1E",
+  "surface": "#E61C1C1E",
   "ink": "#FFFFFF",
-  "accent": "#FA2D48",
-  "corner": 20,
-  "borderWidth": 0,
-  "borderColor": "#38383A",
-  "dim": 0.55,
-  "handleColor": "#48484A"
+  "accent": "#FFFFFF",
+  "corner": 28,
+  "borderWidth": 1,
+  "borderColor": "#26FFFFFF",
+  "dim": 0.5,
+  "handleColor": "#5C5C60"
  },
  "menu": {
-  "surface": "#2C2C2E",
+  "surface": "#E62C2C2E",
   "ink": "#FFFFFF",
-  "accent": "#FA2D48",
-  "corner": 14,
-  "borderWidth": 0,
-  "borderColor": "#38383A"
+  "accent": "#FFFFFF",
+  "corner": 18,
+  "borderWidth": 1,
+  "borderColor": "#2EFFFFFF"
  },
  "dialog": {
-  "surface": "#2C2C2E",
+  "surface": "#E62C2C2E",
   "ink": "#FFFFFF",
-  "accent": "#FA2D48",
-  "corner": 16,
-  "borderWidth": 0,
-  "borderColor": "#38383A"
+  "accent": "#FFFFFF",
+  "corner": 22,
+  "borderWidth": 1,
+  "borderColor": "#2EFFFFFF"
  },
  "pages": [
   {
@@ -661,38 +716,33 @@
      "size": 34
     },
     {
-     "type": "search",
-     "text": "Artists, Songs, Lyrics, and More",
-     "corner": 10
-    },
-    {
      "type": "songs",
      "text": "Top Picks for You",
      "source": "top",
      "layout": "row",
-     "height": 180,
+     "height": 220,
      "limit": 12,
      "gap": 14,
-     "corner": 12
+     "corner": 16
     },
     {
      "type": "songs",
      "text": "Recently Played",
      "source": "recent",
      "layout": "row",
-     "height": 150,
+     "height": 148,
      "limit": 16,
-     "gap": 14,
-     "corner": 10
+     "gap": 12,
+     "corner": 12
     },
     {
      "type": "albums",
-     "text": "Albums for You",
+     "text": "Made for You",
      "source": "top",
      "layout": "row",
-     "height": 150,
-     "gap": 14,
-     "corner": 10
+     "height": 156,
+     "gap": 12,
+     "corner": 12
     },
     {
      "type": "feed"
@@ -714,6 +764,11 @@
      "size": 34
     },
     {
+     "type": "search",
+     "text": "Find in Library",
+     "corner": 20
+    },
+    {
      "type": "links",
      "links": [
       "liked",
@@ -729,7 +784,7 @@
      "layout": "grid",
      "columns": 2,
      "gap": 14,
-     "corner": 10,
+     "corner": 12,
      "limit": 60
     },
     {
@@ -738,8 +793,8 @@
      "source": "top",
      "layout": "row",
      "height": 150,
-     "gap": 14,
-     "corner": 10
+     "gap": 12,
+     "corner": 12
     },
     {
      "type": "artists",
@@ -758,8 +813,8 @@
    "blocks": [
     {
      "type": "header",
-     "height": 260,
-     "corner": 12
+     "height": 290,
+     "corner": 16
     },
     {
      "type": "divider",
@@ -777,8 +832,8 @@
      "source": "this",
      "layout": "row",
      "height": 150,
-     "gap": 14,
-     "corner": 10
+     "gap": 12,
+     "corner": 12
     }
    ]
   },
@@ -789,8 +844,8 @@
    "blocks": [
     {
      "type": "header",
-     "height": 240,
-     "corner": 12
+     "height": 290,
+     "corner": 16
     },
     {
      "type": "divider",
@@ -800,6 +855,7 @@
      "type": "songs",
      "source": "this",
      "layout": "list",
+     "covers": true,
      "corner": 8,
      "limit": 500
     }
@@ -812,7 +868,7 @@
    "blocks": [
     {
      "type": "artist",
-     "height": 300,
+     "height": 320,
      "corner": 0
     },
     {
@@ -829,8 +885,8 @@
      "source": "this",
      "layout": "row",
      "height": 150,
-     "gap": 14,
-     "corner": 10
+     "gap": 12,
+     "corner": 12
     },
     {
      "type": "albums",
@@ -838,8 +894,8 @@
      "source": "singles",
      "layout": "row",
      "height": 140,
-     "gap": 14,
-     "corner": 10
+     "gap": 12,
+     "corner": 12
     },
     {
      "type": "artists",
@@ -860,7 +916,7 @@
    "id": "appearance",
    "type": "choice",
    "name": "Appearance",
-   "description": "Switch between Apple Music Dark and Light mode",
+   "description": "Switch between iOS 26 Dark and Light mode",
    "group": "Look",
    "default": "dark",
    "choices": [
@@ -881,7 +937,7 @@
         "muted": "#6E6E73",
         "accent": "#FA233B",
         "onAccent": "#FFFFFF",
-        "line": "#D1D1D6",
+        "line": "#E5E5EA",
         "error": "#FF3B30"
        }
       },
@@ -890,39 +946,154 @@
        "pureBlack": false
       },
       "miniPlayer": {
-       "background": "#F2F2F7",
+       "background": "#CCF5F5F7",
        "foreground": "#000000",
-       "borderColor": "#D1D1D6"
+       "borderColor": "#80FFFFFF"
       },
       "navBar": {
-       "background": "#F2F2F7",
-       "borderColor": "#D1D1D6",
+       "background": "#CCF5F5F7",
+       "borderColor": "#80FFFFFF",
        "ink": "#6E6E73",
        "active": "#FA233B",
        "indicatorColor": "#FA233B"
       },
       "sheet": {
-       "surface": "#F2F2F7",
+       "surface": "#E6F5F5F7",
        "ink": "#000000",
-       "accent": "#FA233B",
-       "borderColor": "#D1D1D6",
+       "accent": "#000000",
+       "borderColor": "#80FFFFFF",
        "handleColor": "#C7C7CC"
       },
       "menu": {
-       "surface": "#FFFFFF",
+       "surface": "#E6FFFFFF",
        "ink": "#000000",
-       "accent": "#FA233B",
-       "borderColor": "#D1D1D6"
+       "accent": "#000000",
+       "borderColor": "#80FFFFFF"
       },
       "dialog": {
-       "surface": "#FFFFFF",
+       "surface": "#E6FFFFFF",
        "ink": "#000000",
-       "accent": "#FA233B",
-       "borderColor": "#D1D1D6"
+       "accent": "#000000",
+       "borderColor": "#80FFFFFF"
       }
      }
     }
    ]
+  },
+  {
+   "id": "liquidglass",
+   "type": "choice",
+   "name": "Liquid Glass Style",
+   "description": "Customize the iOS 26 Liquid Glass transparency and border glow",
+   "group": "Liquid Glass",
+   "default": "frosted",
+   "choices": [
+    {
+     "id": "frosted",
+     "name": "Frosted (iOS 26 Default)"
+    },
+    {
+     "id": "clear",
+     "name": "Crystal Clear",
+     "patch": {
+      "theme": {
+       "glass": true
+      },
+      "looks": {
+       "glass": true,
+       "menuBlur": true
+      },
+      "miniPlayer": {
+       "background": "#801C1C1E",
+       "borderWidth": 1.2,
+       "borderColor": "#4DFFFFFF"
+      },
+      "navBar": {
+       "background": "#801C1C1E",
+       "borderWidth": 1.2,
+       "borderColor": "#4DFFFFFF"
+      }
+     }
+    },
+    {
+     "id": "heavy",
+     "name": "Heavy Tint",
+     "patch": {
+      "theme": {
+       "glass": true
+      },
+      "looks": {
+       "glass": true,
+       "menuBlur": true
+      },
+      "miniPlayer": {
+       "background": "#EB1C1C1E",
+       "borderWidth": 0.8,
+       "borderColor": "#1FFFFFFF"
+      },
+      "navBar": {
+       "background": "#EB1C1C1E",
+       "borderWidth": 0.8,
+       "borderColor": "#1FFFFFFF"
+      }
+     }
+    },
+    {
+     "id": "off",
+     "name": "Solid (Off)",
+     "patch": {
+      "theme": {
+       "glass": false
+      },
+      "looks": {
+       "glass": false,
+       "menuBlur": false
+      },
+      "miniPlayer": {
+       "background": "#1C1C1E",
+       "borderWidth": 0
+      },
+      "navBar": {
+       "background": "#1C1C1E",
+       "borderWidth": 0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "covertint",
+   "type": "choice",
+   "name": "Playlist & Album Color Wash",
+   "description": "Tints album and playlist pages with colors from the artwork",
+   "group": "Liquid Glass",
+   "default": "on",
+   "choices": [
+    {
+     "id": "on",
+     "name": "On"
+    },
+    {
+     "id": "off",
+     "name": "Off (Clean Background)",
+     "patch": {
+      "theme": {
+       "coverTint": false
+      },
+      "looks": {
+       "nowPlayingColors": false
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "volslider",
+   "type": "switch",
+   "name": "iOS Volume Slider",
+   "description": "Show the Apple Music volume bar on the Now Playing screen",
+   "group": "Now Playing",
+   "default": true
   },
   {
    "id": "lyricsize",
