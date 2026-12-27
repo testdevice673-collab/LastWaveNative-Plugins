@@ -1,5 +1,18 @@
 [
   {
+    "id": "cupertino-music",
+    "name": "Cupertino Music",
+    "author": "testdevice673",
+    "version": "1.0",
+    "description": "A clean Apple Music-inspired skin featuring OLED dark mode, a crisp light mode, glassmorphic surfaces, blurred artwork backgrounds, and bold synced lyrics.",
+    "preview": "https://raw.githubusercontent.com/Clash-Projects/LastWaveNative-Plugins/main/skins/cupertino-music/preview.png",
+    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.0-5e297b2dcf03.lwp",
+    "sha256": "5e297b2dcf0312ec183a522ffb3bb7a7f40aaf962adf3a230f90206233ab8161",
+    "size": 2992722,
+    "format": 1,
+    "code": false
+  },
+  {
     "id": "misprint",
     "name": "Misprint",
     "author": "LastWave",
