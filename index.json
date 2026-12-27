@@ -3,15 +3,22 @@
     "id": "cupertino-music",
     "name": "Cupertino Music",
     "author": "testdevice673",
-    "version": "1.2",
-    "description": "A 1:1 Apple Music UI for Android with translucent frosted controls, rounded artwork, flat scrubber, Lossless pill, bold synced lyrics, Playing Next queue, and Apple Music Home & Library layouts.",
+    "version": "1.3",
+    "description": "1:1 iOS 26 Apple Music Liquid Glass UI with Inter typography, floating glass pill bars, customizable Liquid Glass intensity, cover-tinted playlists & albums, and the iOS Now Playing screen.",
     "preview": "https://raw.githubusercontent.com/Clash-Projects/LastWaveNative-Plugins/main/skins/cupertino-music/preview.png",
-    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.2-6d2cfdbc9fc7.lwp",
-    "sha256": "6d2cfdbc9fc773e1927dfaffb574e7ee0c5f953152942180119fc923a3afbc3b",
-    "size": 3334171,
+    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.3-94c4e43cfaea.lwp",
+    "sha256": "94c4e43cfaeaec661b4c70c06d2acd4546a92c46efe34b5ec66213c1741938cf",
+    "size": 3334741,
     "format": 1,
     "code": false,
     "versions": [
+      {
+        "version": "1.2",
+        "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.2-6d2cfdbc9fc7.lwp",
+        "sha256": "6d2cfdbc9fc773e1927dfaffb574e7ee0c5f953152942180119fc923a3afbc3b",
+        "size": 3334171,
+        "format": 1
+      },
       {
         "version": "1.1",
         "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.1-456a7cf07898.lwp",
