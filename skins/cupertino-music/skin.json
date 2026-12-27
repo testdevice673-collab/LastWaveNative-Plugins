@@ -3,8 +3,8 @@
  "id": "cupertino-music",
  "name": "Cupertino Music",
  "author": "testdevice673",
- "version": "1.1",
- "description": "A 1:1 Apple Music-inspired UI featuring the signature Now Playing screen, blurred artwork backdrop, built-in volume slider, Lossless badge, bold synced lyrics, Playing Next queue, and iOS-style Home and Library pages.",
+ "version": "1.2",
+ "description": "A 1:1 Apple Music UI for Android with translucent frosted controls, rounded artwork, flat scrubber, Lossless pill, bold synced lyrics, Playing Next queue, and Apple Music Home & Library layouts.",
  "preview": "preview.png",
  "theme": {
   "colors": {
@@ -67,7 +67,7 @@
   "cornerScale": 1,
   "outline": 0,
   "glass": true,
-  "coverTint": true,
+  "coverTint": false,
   "motion": "default"
  },
  "looks": {
@@ -75,20 +75,21 @@
   "pureBlack": true,
   "glass": true,
   "menuBlur": true,
-  "nowPlayingColors": true
+  "nowPlayingColors": false
  },
  "player": {
   "name": "Apple Music",
   "background": {
    "type": "artwork",
-   "blur": 85,
-   "color": "#121212"
+   "blur": 90,
+   "color": "#1C1C1E"
   },
   "foreground": "#FFFFFF",
   "accent": "#FA2D48",
   "artwork": {
-   "shape": "square",
-   "size": 0.84
+   "shape": "rounded",
+   "corner": 14,
+   "size": 0.86
   },
   "pages": [
    [
@@ -96,31 +97,24 @@
      "type": "column",
      "x": 0.5,
      "y": 0.5,
-     "width": 0.88,
-     "height": 0.94,
-     "gap": 12,
+     "width": 0.86,
+     "height": 0.9,
+     "gap": 18,
      "align": "center",
      "arrange": "center",
      "children": [
       {
-       "type": "stack",
-       "width": 0.14,
-       "height": 0.008,
-       "color": "#FFFFFF55",
-       "corner": 10,
-       "action": "collapse"
-      },
-      {
        "type": "spacer",
-       "weight": 1
+       "weight": 0.6
       },
       {
        "type": "artwork",
-       "width": 0.84
+       "width": 0.86,
+       "corner": 14
       },
       {
        "type": "spacer",
-       "weight": 1
+       "weight": 0.8
       },
       {
        "type": "row",
@@ -145,8 +139,8 @@
           {
            "type": "text",
            "text": "{artist}",
-           "textSize": 18,
-           "color": "#FFFFFFB3",
+           "textSize": 19,
+           "color": "#B3FFFFFF",
            "align": "start",
            "width": 1
           }
@@ -154,33 +148,33 @@
         },
         {
          "type": "stack",
-         "color": "#FFFFFF24",
+         "color": "#29FFFFFF",
          "corner": 20,
          "padding": 8,
          "action": "like",
          "children": [
           {
            "type": "vector",
-           "path": "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z",
+           "path": "M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.048
+           "width": 0.052
           }
          ]
         },
         {
          "type": "stack",
-         "color": "#FFFFFF24",
+         "color": "#29FFFFFF",
          "corner": 20,
          "padding": 8,
          "action": "menu",
          "children": [
           {
            "type": "vector",
-           "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
+           "path": "M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.048
+           "width": 0.052
           }
          ]
         }
@@ -189,15 +183,15 @@
       {
        "type": "column",
        "width": 1,
-       "gap": 4,
+       "gap": 8,
        "children": [
         {
          "type": "progress",
-         "style": "knob",
+         "style": "bar",
          "seek": true,
-         "thickness": 6,
-         "color": "#FFFFFF",
-         "track": "#FFFFFF3D",
+         "thickness": 7,
+         "color": "#E6FFFFFF",
+         "track": "#38FFFFFF",
          "width": 1
         },
         {
@@ -209,23 +203,23 @@
            "type": "time",
            "text": "{time}",
            "textSize": 12,
-           "color": "#FFFFFF99",
+           "color": "#99FFFFFF",
            "align": "start",
            "weight": 1
           },
           {
            "type": "stack",
-           "color": "#FFFFFF24",
+           "color": "#29FFFFFF",
            "corner": 6,
-           "padding": 4,
+           "padding": 5,
            "action": "quality",
            "when": "quality",
            "children": [
             {
              "type": "text",
              "text": "{quality}",
-             "textSize": 10,
-             "color": "#FFFFFFCC"
+             "textSize": 11,
+             "color": "#E6FFFFFF"
             }
            ]
           },
@@ -233,7 +227,7 @@
            "type": "time",
            "text": "{duration}",
            "textSize": 12,
-           "color": "#FFFFFF99",
+           "color": "#99FFFFFF",
            "align": "end",
            "weight": 1
           }
@@ -242,11 +236,14 @@
        ]
       },
       {
+       "type": "spacer",
+       "weight": 0.4
+      },
+      {
        "type": "row",
-       "width": 0.9,
+       "width": 0.92,
        "arrange": "evenly",
        "align": "center",
-       "padding": 6,
        "children": [
         {
          "type": "stack",
@@ -258,7 +255,7 @@
            "path": "M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.1
+           "width": 0.115
           }
          ]
         },
@@ -273,7 +270,7 @@
            "path": "M8 5.14v14l11-7-11-7z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.135
+           "width": 0.15
           }
          ]
         },
@@ -288,7 +285,7 @@
            "path": "M6 4h4v16H6V4zm8 0h4v16h-4V4z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.135
+           "width": 0.15
           }
          ]
         },
@@ -302,93 +299,51 @@
            "path": "M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.1
+           "width": 0.115
           }
          ]
         }
        ]
       },
       {
-       "type": "row",
-       "width": 1,
-       "gap": 10,
-       "align": "center",
-       "children": [
-        {
-         "type": "stack",
-         "action": "mute",
-         "children": [
-          {
-           "type": "vector",
-           "path": "M7 9v6h4l5 5V4l-5 5H7z",
-           "viewBox": "0 0 24 24",
-           "color": "#FFFFFF99",
-           "width": 0.048
-          }
-         ]
-        },
-        {
-         "type": "volume",
-         "thickness": 6,
-         "color": "#FFFFFF",
-         "track": "#FFFFFF3D",
-         "weight": 1
-        },
-        {
-         "type": "vector",
-         "path": "M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z",
-         "viewBox": "0 0 24 24",
-         "color": "#FFFFFF99",
-         "width": 0.052
-        }
-       ]
+       "type": "spacer",
+       "weight": 0.7
       },
       {
        "type": "row",
-       "width": 0.85,
+       "width": 0.72,
        "arrange": "evenly",
        "align": "center",
-       "padding": 4,
        "children": [
         {
          "type": "stack",
-         "padding": 8,
+         "padding": 10,
          "action": "lyrics",
          "children": [
           {
            "type": "vector",
-           "path": "M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z",
+           "path": "M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12zM7 9h2v2H7V9zm4 0h2v2h-2V9zm4 0h2v2h-2V9z",
            "viewBox": "0 0 24 24",
-           "color": "#FFFFFFB3",
-           "width": 0.06
+           "color": "#CCFFFFFF",
+           "width": 0.068
           }
          ]
         },
         {
-         "type": "stack",
-         "padding": 8,
-         "action": "output",
-         "children": [
-          {
-           "type": "vector",
-           "path": "M6 22h12l-6-6-6 6zM21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h4v-2H3V5h18v12h-4v2h4c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z",
-           "viewBox": "0 0 24 24",
-           "color": "#FFFFFFB3",
-           "width": 0.06
-          }
-         ]
+         "type": "spacer",
+         "weight": 1
         },
         {
          "type": "stack",
-         "padding": 8,
+         "padding": 10,
          "action": "queue",
          "children": [
           {
            "type": "vector",
            "path": "M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z",
            "viewBox": "0 0 24 24",
-           "color": "#FFFFFFB3",
-           "width": 0.06
+           "color": "#CCFFFFFF",
+           "width": 0.068
           }
          ]
         }
@@ -403,8 +358,8 @@
      "x": 0.5,
      "y": 0.5,
      "width": 0.88,
-     "height": 0.94,
-     "gap": 12,
+     "height": 0.92,
+     "gap": 14,
      "align": "center",
      "children": [
       {
@@ -415,7 +370,8 @@
        "children": [
         {
          "type": "artwork",
-         "width": 0.14
+         "width": 0.14,
+         "corner": 8
         },
         {
          "type": "column",
@@ -435,7 +391,7 @@
            "type": "text",
            "text": "{artist}",
            "textSize": 15,
-           "color": "#FFFFFF99",
+           "color": "#99FFFFFF",
            "align": "start",
            "width": 1
           }
@@ -443,17 +399,17 @@
         },
         {
          "type": "stack",
-         "color": "#FFFFFF24",
+         "color": "#29FFFFFF",
          "corner": 20,
          "padding": 8,
          "action": "menu",
          "children": [
           {
            "type": "vector",
-           "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
+           "path": "M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.045
+           "width": 0.048
           }
          ]
         }
@@ -481,7 +437,7 @@
            "path": "M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.085
+           "width": 0.09
           }
          ]
         },
@@ -496,7 +452,7 @@
            "path": "M8 5.14v14l11-7-11-7z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.115
+           "width": 0.12
           }
          ]
         },
@@ -511,7 +467,7 @@
            "path": "M6 4h4v16H6V4zm8 0h4v16h-4V4z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.115
+           "width": 0.12
           }
          ]
         },
@@ -525,7 +481,7 @@
            "path": "M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.085
+           "width": 0.09
           }
          ]
         }
@@ -540,8 +496,8 @@
      "x": 0.5,
      "y": 0.5,
      "width": 0.88,
-     "height": 0.94,
-     "gap": 12,
+     "height": 0.92,
+     "gap": 14,
      "align": "center",
      "children": [
       {
@@ -552,7 +508,8 @@
        "children": [
         {
          "type": "artwork",
-         "width": 0.14
+         "width": 0.14,
+         "corner": 8
         },
         {
          "type": "column",
@@ -572,7 +529,7 @@
            "type": "text",
            "text": "{artist}",
            "textSize": 15,
-           "color": "#FFFFFF99",
+           "color": "#99FFFFFF",
            "align": "start",
            "width": 1
           }
@@ -596,7 +553,7 @@
         },
         {
          "type": "stack",
-         "color": "#FFFFFF24",
+         "color": "#29FFFFFF",
          "corner": 10,
          "padding": 8,
          "action": "shuffle",
@@ -612,7 +569,7 @@
         },
         {
          "type": "stack",
-         "color": "#FFFFFF24",
+         "color": "#29FFFFFF",
          "corner": 10,
          "padding": 8,
          "action": "repeat",
@@ -701,12 +658,22 @@
     {
      "type": "heading",
      "text": "Home",
-     "size": 32
+     "size": 34
     },
     {
      "type": "search",
      "text": "Artists, Songs, Lyrics, and More",
      "corner": 10
+    },
+    {
+     "type": "songs",
+     "text": "Top Picks for You",
+     "source": "top",
+     "layout": "row",
+     "height": 180,
+     "limit": 12,
+     "gap": 14,
+     "corner": 12
     },
     {
      "type": "songs",
@@ -719,12 +686,13 @@
      "corner": 10
     },
     {
-     "type": "songs",
-     "text": "Top Picks for You",
+     "type": "albums",
+     "text": "Albums for You",
      "source": "top",
-     "layout": "list",
-     "limit": 5,
-     "corner": 8
+     "layout": "row",
+     "height": 150,
+     "gap": 14,
+     "corner": 10
     },
     {
      "type": "feed"
@@ -743,11 +711,20 @@
     {
      "type": "heading",
      "text": "Library",
-     "size": 32
+     "size": 34
+    },
+    {
+     "type": "links",
+     "links": [
+      "liked",
+      "downloads",
+      "local",
+      "stats"
+     ]
     },
     {
      "type": "playlists",
-     "text": "Playlists",
+     "text": "Recently Added",
      "source": "library",
      "layout": "grid",
      "columns": 2,
@@ -757,7 +734,7 @@
     },
     {
      "type": "albums",
-     "text": "Recently Added",
+     "text": "Albums",
      "source": "top",
      "layout": "row",
      "height": 150,
