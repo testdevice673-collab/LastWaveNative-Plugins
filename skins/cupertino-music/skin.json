@@ -1,0 +1,263 @@
+{
+ "format": 1,
+ "id": "cupertino-music",
+ "name": "Cupertino Music",
+ "author": "testdevice673",
+ "version": "1.0",
+ "description": "A clean Apple Music-inspired skin featuring OLED dark mode, a crisp light mode, glassmorphic surfaces, blurred artwork backgrounds, and bold synced lyrics.",
+ "preview": "preview.png",
+ "theme": {
+  "colors": {
+   "background": "#000000",
+   "surface": "#1C1C1E",
+   "container": "#2C2C2E",
+   "ink": "#FFFFFF",
+   "muted": "#8E8E93",
+   "accent": "#FA2D48",
+   "onAccent": "#FFFFFF",
+   "line": "#38383A",
+   "error": "#FF453A"
+  },
+  "lyrics": {
+   "style": "custom",
+   "weight": 700,
+   "textSize": "$lyricsize",
+   "align": "$lyricalign",
+   "anchor": 0.35,
+   "gap": 18,
+   "lines": 0,
+   "past": {
+    "color": "#8E8E93",
+    "opacity": 0.45,
+    "scale": 0.96
+   },
+   "current": {
+    "color": "#FFFFFF"
+   },
+   "next": {
+    "color": "#8E8E93",
+    "opacity": 0.65,
+    "scale": 0.96
+   },
+   "unsung": "#8E8E93",
+   "transition": 300,
+   "bounce": 0.15,
+   "fade": 0.18,
+   "subLineSize": 16,
+   "subLineColor": "#FA2D48"
+  },
+  "queue": {
+   "style": "custom",
+   "title": "Playing Next",
+   "covers": true,
+   "coverSize": 48,
+   "coverCorner": 8,
+   "numbers": false,
+   "times": true,
+   "textSize": 15,
+   "weight": 500,
+   "color": "#FFFFFF",
+   "muted": "#8E8E93",
+   "current": "#FA2D48",
+   "currentBackground": "#2C2C2E",
+   "corner": 10,
+   "gap": 6
+  },
+  "corners": "default",
+  "cornerScale": 1,
+  "outline": 0,
+  "glass": true,
+  "coverTint": true,
+  "motion": "default"
+ },
+ "looks": {
+  "themeMode": "dark",
+  "pureBlack": true,
+  "glass": true,
+  "menuBlur": true,
+  "nowPlayingColors": true
+ },
+ "player": {
+  "name": "Cupertino",
+  "background": {
+   "type": "artwork",
+   "blur": 60,
+   "color": "#121212"
+  },
+  "foreground": "#FFFFFF",
+  "accent": "#FA2D48",
+  "artwork": {
+   "shape": "square",
+   "size": 0.82
+  }
+ },
+ "miniPlayer": {
+  "background": "#1C1C1E",
+  "foreground": "#FFFFFF",
+  "height": 64,
+  "margin": 12,
+  "corner": 14,
+  "borderWidth": 0,
+  "borderColor": "#38383A",
+  "artworkShape": "square",
+  "previous": false,
+  "progress": true
+ },
+ "navBar": {
+  "background": "#1C1C1E",
+  "borderWidth": 0,
+  "borderColor": "#38383A",
+  "corner": 16,
+  "margin": 0,
+  "height": 64,
+  "labels": "always",
+  "iconSize": 24,
+  "ink": "#8E8E93",
+  "active": "#FA2D48",
+  "indicator": "line",
+  "indicatorColor": "#FA2D48"
+ },
+ "sheet": {
+  "surface": "#1C1C1E",
+  "ink": "#FFFFFF",
+  "accent": "#FA2D48",
+  "corner": 20,
+  "borderWidth": 0,
+  "borderColor": "#38383A",
+  "dim": 0.55,
+  "handleColor": "#48484A"
+ },
+ "menu": {
+  "surface": "#1C1C1E",
+  "ink": "#FFFFFF",
+  "accent": "#FA2D48",
+  "corner": 14,
+  "borderWidth": 0,
+  "borderColor": "#38383A"
+ },
+ "dialog": {
+  "surface": "#1C1C1E",
+  "ink": "#FFFFFF",
+  "accent": "#FA2D48",
+  "corner": 18,
+  "borderWidth": 0,
+  "borderColor": "#38383A"
+ },
+ "settings": [
+  {
+   "id": "appearance",
+   "type": "choice",
+   "name": "Appearance",
+   "description": "Switch between OLED Dark and crisp Light mode",
+   "group": "Look",
+   "default": "dark",
+   "choices": [
+    {
+     "id": "dark",
+     "name": "Dark Mode"
+    },
+    {
+     "id": "light",
+     "name": "Light Mode",
+     "patch": {
+      "theme": {
+       "colors": {
+        "background": "#FFFFFF",
+        "surface": "#F2F2F7",
+        "container": "#E5E5EA",
+        "ink": "#000000",
+        "muted": "#6E6E73",
+        "accent": "#FA233B",
+        "onAccent": "#FFFFFF",
+        "line": "#D1D1D6",
+        "error": "#FF3B30"
+       },
+       "lyrics": {
+        "past": {
+         "color": "#6E6E73"
+        },
+        "current": {
+         "color": "#000000"
+        },
+        "next": {
+         "color": "#6E6E73"
+        },
+        "unsung": "#6E6E73",
+        "subLineColor": "#FA233B"
+       },
+       "queue": {
+        "color": "#000000",
+        "muted": "#6E6E73",
+        "current": "#FA233B",
+        "currentBackground": "#E5E5EA"
+       }
+      },
+      "looks": {
+       "themeMode": "light",
+       "pureBlack": false
+      },
+      "miniPlayer": {
+       "background": "#F2F2F7",
+       "foreground": "#000000",
+       "borderColor": "#D1D1D6"
+      },
+      "navBar": {
+       "background": "#F2F2F7",
+       "borderColor": "#D1D1D6",
+       "ink": "#6E6E73",
+       "active": "#FA233B",
+       "indicatorColor": "#FA233B"
+      },
+      "sheet": {
+       "surface": "#F2F2F7",
+       "ink": "#000000",
+       "accent": "#FA233B",
+       "borderColor": "#D1D1D6",
+       "handleColor": "#C7C7CC"
+      },
+      "menu": {
+       "surface": "#F2F2F7",
+       "ink": "#000000",
+       "accent": "#FA233B",
+       "borderColor": "#D1D1D6"
+      },
+      "dialog": {
+       "surface": "#F2F2F7",
+       "ink": "#000000",
+       "accent": "#FA233B",
+       "borderColor": "#D1D1D6"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "lyricsize",
+   "type": "slider",
+   "name": "Lyrics size",
+   "group": "Text",
+   "min": 18,
+   "max": 40,
+   "step": 1,
+   "default": 28,
+   "unit": "sp"
+  },
+  {
+   "id": "lyricalign",
+   "type": "choice",
+   "name": "Lyrics alignment",
+   "group": "Text",
+   "default": "start",
+   "choices": [
+    {
+     "id": "start",
+     "name": "Left"
+    },
+    {
+     "id": "center",
+     "name": "Center"
+    }
+   ]
+  }
+ ]
+}
