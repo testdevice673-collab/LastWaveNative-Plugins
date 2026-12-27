@@ -6,9 +6,9 @@
     "version": "1.2",
     "description": "A 1:1 Apple Music UI for Android with translucent frosted controls, rounded artwork, flat scrubber, Lossless pill, bold synced lyrics, Playing Next queue, and Apple Music Home & Library layouts.",
     "preview": "https://raw.githubusercontent.com/Clash-Projects/LastWaveNative-Plugins/main/skins/cupertino-music/preview.png",
-    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.2-8f22127d5546.lwp",
-    "sha256": "8f22127d55469dcb818afa5685db7ca513d19c9a2fbebe9fd861831d6ae8340d",
-    "size": 2994586,
+    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.2-6d2cfdbc9fc7.lwp",
+    "sha256": "6d2cfdbc9fc773e1927dfaffb574e7ee0c5f953152942180119fc923a3afbc3b",
+    "size": 3334171,
     "format": 1,
     "code": false,
     "versions": [
