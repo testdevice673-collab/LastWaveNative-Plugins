@@ -3,8 +3,8 @@
  "id": "cupertino-music",
  "name": "Cupertino Music",
  "author": "testdevice673",
- "version": "4.1",
- "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, 6-zone Liquid Mesh player backdrop, locked zero-overlap player with shining Lossless pill, sticky bold LastWave & Library headers, and cover-tinted playlists.",
+ "version": "4.2",
+ "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, 6-zone Liquid Mesh player backdrop, locked zero-overlap player with shining quality pill, inline lyrics, volume slider, sticky bold headers, and cover-tinted playlists.",
  "preview": "preview.png",
  "theme": {
   "colors": {
@@ -134,33 +134,33 @@
   "accent": "#FFFFFF",
   "artwork": {
    "shape": "rounded",
-   "corner": 16,
+   "corner": 14,
    "size": 0.8,
    "media": "$media"
   },
   "animations": {
    "pillShine": {
-    "seconds": 2.8,
+    "seconds": 2.6,
     "repeat": "loop",
     "easing": "ease-in-out",
     "keyframes": [
      {
-      "opacity": 0.65,
-      "scale": 0.96
+      "opacity": 0.72,
+      "scale": 0.99
      },
      {
       "at": 0.5,
       "opacity": 1.0,
-      "scale": 1.08
+      "scale": 1.025
      },
      {
-      "opacity": 0.65,
-      "scale": 0.96
+      "opacity": 0.72,
+      "scale": 0.99
      }
     ]
    },
    "tapPop": {
-    "seconds": 0.32,
+    "seconds": 0.3,
     "easing": "ease-out",
     "keyframes": [
      {
@@ -168,11 +168,11 @@
      },
      {
       "at": 0.25,
-      "scale": 0.84
+      "scale": 0.85
      },
      {
       "at": 0.65,
-      "scale": 1.07
+      "scale": 1.06
      },
      {
       "scale": 1
@@ -208,7 +208,7 @@
     "easing": "ease-out",
     "keyframes": [
      {
-      "y": 12,
+      "y": 10,
       "opacity": 0
      },
      {
@@ -218,12 +218,12 @@
     ]
    },
    "artOpen": {
-    "seconds": 0.42,
+    "seconds": 0.4,
     "easing": "ease-out",
     "keyframes": [
      {
-      "scale": 0.92,
-      "opacity": 0.7
+      "scale": 0.93,
+      "opacity": 0.75
      },
      {
       "scale": 1,
@@ -239,31 +239,15 @@
      "x": 0.5,
      "y": 0.5,
      "width": 0.86,
-     "height": 0.94,
-     "gap": 8,
+     "height": 0.92,
+     "gap": 6,
      "align": "center",
      "arrange": "center",
      "when": "!landscape",
      "children": [
       {
-       "type": "stack",
-       "width": 1,
-       "height": 0.022,
-       "align": "center",
-       "action": "collapse",
-       "children": [
-        {
-         "type": "stack",
-         "width": 0.11,
-         "height": 0.006,
-         "color": "#59FFFFFF",
-         "corner": 10
-        }
-       ]
-      },
-      {
        "type": "spacer",
-       "weight": 0.25
+       "weight": 0.35
       },
       {
        "type": "stack",
@@ -278,7 +262,7 @@
        "states": [
         {
          "when": "paused",
-         "scale": 0.84,
+         "scale": 0.85,
          "transition": {
           "stiffness": 180,
           "damping": 0.72
@@ -289,13 +273,13 @@
         {
          "type": "artwork",
          "width": 0.8,
-         "corner": 16
+         "corner": 14
         }
        ]
       },
       {
        "type": "spacer",
-       "weight": 0.4
+       "weight": 0.45
       },
       {
        "type": "row",
@@ -326,9 +310,9 @@
           {
            "type": "text",
            "text": "{artist}",
-           "textSize": 17,
+           "textSize": 18,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#B3FFFFFF",
+           "color": "#A6FFFFFF",
            "align": "start",
            "width": 1
           }
@@ -347,7 +331,7 @@
            "path": "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.058
+           "width": 0.06
           }
          ]
         },
@@ -361,7 +345,7 @@
            "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.058
+           "width": 0.06
           }
          ]
         }
@@ -370,7 +354,7 @@
       {
        "type": "stack",
        "width": 1,
-       "height": 0.048,
+       "height": 0.044,
        "align": "center",
        "children": [
         {
@@ -384,12 +368,12 @@
           {
            "type": "lyrics",
            "width": 0.78,
-           "height": 0.042,
+           "height": 0.04,
            "lyrics": {
             "style": "custom",
             "font": "fonts/Inter-Medium.ttf",
             "weight": 500,
-            "textSize": 15,
+            "textSize": 16,
             "align": "start",
             "anchor": 0.5,
             "gap": 0,
@@ -427,89 +411,59 @@
       {
        "type": "column",
        "width": 1,
-       "gap": 6,
+       "gap": 7,
        "children": [
         {
          "type": "progress",
          "style": "bar",
          "seek": true,
          "thickness": 7,
-         "color": "#E6FFFFFF",
+         "color": "#F2FFFFFF",
          "track": "#38FFFFFF",
          "width": 1
         },
         {
-         "type": "stack",
+         "type": "row",
          "width": 1,
-         "height": 0.04,
          "align": "center",
          "children": [
           {
-           "type": "row",
-           "width": 1,
-           "align": "center",
+           "type": "time",
+           "text": "{time}",
+           "textSize": 12,
+           "font": "fonts/Inter-Medium.ttf",
+           "color": "#A6FFFFFF",
+           "align": "start",
+           "weight": 1
+          },
+          {
+           "type": "stack",
+           "color": "#33FFFFFF",
+           "borderWidth": 1.2,
+           "borderColor": "#A6FFFFFF",
+           "corner": 20,
+           "padding": 6,
+           "action": "sheet:audio",
+           "when": "quality",
+           "animate": "pillShine",
            "children": [
             {
-             "type": "time",
-             "text": "{time}",
-             "textSize": 12,
-             "font": "fonts/Inter-Medium.ttf",
-             "color": "#99FFFFFF",
-             "align": "start",
-             "width": 0.13
-            },
-            {
-             "type": "spacer",
-             "weight": 1
-            },
-            {
-             "type": "stack",
-             "color": "#33FFFFFF",
-             "borderWidth": 1.1,
-             "borderColor": "#8CFFFFFF",
-             "corner": 16,
-             "padding": 5,
-             "action": "sheet:audio",
-             "when": "quality",
-             "children": [
-              {
-               "type": "row",
-               "gap": 5,
-               "align": "center",
-               "children": [
-                {
-                 "type": "vector",
-                 "path": "M3 10h2v4H3v-4zm4-4h2v12H7V6zm4-3h2v18h-2V3zm4 3h2v12h-2V6zm4 4h2v4h-2v-4z",
-                 "viewBox": "0 0 24 24",
-                 "color": "#FFFFFF",
-                 "width": 0.036,
-                 "animate": "pillShine"
-                },
-                {
-                 "type": "text",
-                 "text": "{quality}",
-                 "textSize": 10,
-                 "font": "fonts/Inter-Bold.ttf",
-                 "color": "#FFFFFF"
-                }
-               ]
-              }
-             ]
-            },
-            {
-             "type": "spacer",
-             "weight": 1
-            },
-            {
-             "type": "time",
-             "text": "{duration}",
-             "textSize": 12,
-             "font": "fonts/Inter-Medium.ttf",
-             "color": "#99FFFFFF",
-             "align": "end",
-             "width": 0.13
+             "type": "text",
+             "text": "✦  {quality}",
+             "textSize": 11,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
             }
            ]
+          },
+          {
+           "type": "time",
+           "text": "{duration}",
+           "textSize": 12,
+           "font": "fonts/Inter-Medium.ttf",
+           "color": "#A6FFFFFF",
+           "align": "end",
+           "weight": 1
           }
          ]
         }
@@ -517,7 +471,7 @@
       },
       {
        "type": "spacer",
-       "weight": 0.35
+       "weight": 0.4
       },
       {
        "type": "row",
@@ -538,7 +492,7 @@
            "path": "M10.4 4.5 Q11.8 3.7 11.8 5.3 V18.7 Q11.8 20.3 10.4 19.5 L2.2 13.0 Q1.0 12.0 2.2 11.0 Z M20.8 4.5 Q22.2 3.7 22.2 5.3 V18.7 Q22.2 20.3 20.8 19.5 L12.6 13.0 Q11.4 12.0 12.6 11.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.125
+           "width": 0.132
           }
          ]
         },
@@ -557,7 +511,7 @@
            "path": "M6.5 3.8 Q6.5 2.2 8.0 3.0 L20.2 10.6 Q21.6 11.5 20.2 12.4 L8.0 20.0 Q6.5 20.8 6.5 19.2 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.155
+           "width": 0.16
           }
          ]
         },
@@ -576,7 +530,7 @@
            "path": "M6.0 3.0 H8.0 Q9.8 3.0 9.8 4.8 V19.2 Q9.8 21.0 8.0 21.0 H6.0 Q4.2 21.0 4.2 19.2 V4.8 Q4.2 3.0 6.0 3.0 Z M16.0 3.0 H18.0 Q19.8 3.0 19.8 4.8 V19.2 Q19.8 21.0 18.0 21.0 H16.0 Q14.2 21.0 14.2 19.2 V4.8 Q14.2 3.0 16.0 3.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.155
+           "width": 0.16
           }
          ]
         },
@@ -593,7 +547,7 @@
            "path": "M3.2 4.5 Q1.8 3.7 1.8 5.3 V18.7 Q1.8 20.3 3.2 19.5 L11.4 13.0 Q12.6 12.0 11.4 11.0 Z M13.6 4.5 Q12.2 3.7 12.2 5.3 V18.7 Q12.2 20.3 13.6 19.5 L21.8 13.0 Q23.0 12.0 21.8 11.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.125
+           "width": 0.132
           }
          ]
         }
@@ -601,7 +555,19 @@
       },
       {
        "type": "spacer",
-       "weight": 0.45
+       "weight": 0.4
+      },
+      {
+       "type": "volume",
+       "thickness": 6,
+       "color": "#F2FFFFFF",
+       "track": "#38FFFFFF",
+       "width": 1,
+       "when": "$volslider"
+      },
+      {
+       "type": "spacer",
+       "weight": 0.35
       },
       {
        "type": "row",
@@ -626,10 +592,10 @@
         {
          "type": "stack",
          "color": "#26FFFFFF",
-         "borderWidth": 1,
-         "borderColor": "#59FFFFFF",
-         "corner": 24,
-         "padding": 4,
+         "borderWidth": 0.9,
+         "borderColor": "#45FFFFFF",
+         "corner": 26,
+         "padding": 5,
          "children": [
           {
            "type": "row",
@@ -647,15 +613,15 @@
                "path": "M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0-4a6 6 0 0 0-6 6c0 1.66.68 3.16 1.76 4.24l1.42-1.42A3.99 3.99 0 0 1 8 12a4 4 0 0 1 8 0c0 1.1-.45 2.1-1.18 2.82l1.42 1.42A5.98 5.98 0 0 0 18 12a6 6 0 0 0-6-6zm0-4C6.48 2 2 6.48 2 12c0 2.76 1.12 5.26 2.93 7.07l1.41-1.41A7.96 7.96 0 0 1 4 12c0-4.42 3.58-8 8-8s8 3.58 8 8c0 2.21-.9 4.21-2.34 5.66l1.41 1.41A9.97 9.97 0 0 0 22 12c0-5.52-4.48-10-10-10zm-3 18h6l-3-3-3 3z",
                "viewBox": "0 0 24 24",
                "color": "#FFFFFF",
-               "width": 0.056
+               "width": 0.058
               }
              ]
             },
             {
              "type": "box",
              "width": 0.003,
-             "height": 0.024,
-             "color": "#45FFFFFF"
+             "height": 0.025,
+             "color": "#38FFFFFF"
             },
             {
              "type": "stack",
@@ -667,7 +633,7 @@
                "path": "M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",
                "viewBox": "0 0 24 24",
                "color": "#FFFFFF",
-               "width": 0.056
+               "width": 0.058
               }
              ]
             }
@@ -734,7 +700,7 @@
         {
          "type": "artwork",
          "width": 0.36,
-         "corner": 16
+         "corner": 14
         }
        ]
       },
@@ -771,7 +737,7 @@
              "text": "{artist}",
              "textSize": 17,
              "font": "fonts/Inter-Medium.ttf",
-             "color": "#B3FFFFFF",
+             "color": "#A6FFFFFF",
              "align": "start",
              "width": 1
             }
@@ -815,7 +781,7 @@
          "style": "bar",
          "seek": true,
          "thickness": 6,
-         "color": "#E6FFFFFF",
+         "color": "#F2FFFFFF",
          "track": "#38FFFFFF",
          "width": 1
         },
@@ -829,60 +795,38 @@
            "text": "{time}",
            "textSize": 12,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#99FFFFFF",
+           "color": "#A6FFFFFF",
            "align": "start",
-           "width": 0.1
-          },
-          {
-           "type": "spacer",
            "weight": 1
           },
           {
            "type": "stack",
            "color": "#33FFFFFF",
-           "borderWidth": 1,
-           "borderColor": "#8CFFFFFF",
-           "corner": 14,
-           "padding": 4,
+           "borderWidth": 1.1,
+           "borderColor": "#A6FFFFFF",
+           "corner": 18,
+           "padding": 5,
            "action": "sheet:audio",
            "when": "quality",
+           "animate": "pillShine",
            "children": [
             {
-             "type": "row",
-             "gap": 4,
-             "align": "center",
-             "children": [
-              {
-               "type": "vector",
-               "path": "M3 10h2v4H3v-4zm4-4h2v12H7V6zm4-3h2v18h-2V3zm4 3h2v12h-2V6zm4 4h2v4h-2v-4z",
-               "viewBox": "0 0 24 24",
-               "color": "#FFFFFF",
-               "width": 0.02,
-               "animate": "pillShine"
-              },
-              {
-               "type": "text",
-               "text": "{quality}",
-               "textSize": 10,
-               "font": "fonts/Inter-Bold.ttf",
-               "color": "#FFFFFF"
-              }
-             ]
+             "type": "text",
+             "text": "✦  {quality}",
+             "textSize": 10,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
             }
            ]
-          },
-          {
-           "type": "spacer",
-           "weight": 1
           },
           {
            "type": "time",
            "text": "{duration}",
            "textSize": 12,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#99FFFFFF",
+           "color": "#A6FFFFFF",
            "align": "end",
-           "width": 0.1
+           "weight": 1
           }
          ]
         },
@@ -2132,7 +2076,8 @@
    "blocks": [
     {
      "type": "header",
-     "height": 300,
+     "align": "center",
+     "height": 235,
      "corner": 16
     },
     {
@@ -2161,7 +2106,8 @@
    "blocks": [
     {
      "type": "header",
-     "height": 300,
+     "align": "center",
+     "height": 235,
      "corner": 16
     },
     {
@@ -2439,40 +2385,12 @@
    "default": 0.32
   },
   {
-   "id": "pagewash",
-   "type": "choice",
-   "name": "Playlist & Album Page Style",
-   "description": "Switch between full-bleed cover-header or LastWave's native playlist screen",
-   "group": "Pages",
-   "default": "ios26",
-   "choices": [
-    {
-     "id": "ios26",
-     "name": "iOS 26.4 Clean Header (No Top Bar)"
-    },
-    {
-     "id": "native",
-     "name": "LastWave Native Playlist & Album"
-    }
-   ]
-  },
-  {
-   "id": "libmode",
-   "type": "choice",
-   "name": "Library Page Style",
-   "description": "Switch between iOS 26 Pinned Grid or LastWave Native (keeps long-press pinning)",
-   "group": "Pages",
-   "default": "ios26",
-   "choices": [
-    {
-     "id": "ios26",
-     "name": "iOS 26 Pinned Grid + Recently Added"
-    },
-    {
-     "id": "native",
-     "name": "LastWave Native Default (Long-press & Pin)"
-    }
-   ]
+   "id": "volslider",
+   "type": "switch",
+   "name": "Player Volume Slider",
+   "description": "Show the volume slider above the bottom player bar",
+   "group": "Now Playing",
+   "default": true
   },
   {
    "id": "media",
@@ -2514,6 +2432,42 @@
    "description": "Text displayed below the AirPlay/Jam pill",
    "group": "Now Playing",
    "default": "This Phone"
+  },
+  {
+   "id": "pagewash",
+   "type": "choice",
+   "name": "Playlist & Album Page Style",
+   "description": "Switch between custom header or LastWave's native playlist screen",
+   "group": "Pages",
+   "default": "ios26",
+   "choices": [
+    {
+     "id": "ios26",
+     "name": "iOS 26.4 Clean Header"
+    },
+    {
+     "id": "native",
+     "name": "LastWave Native Playlist & Album"
+    }
+   ]
+  },
+  {
+   "id": "libmode",
+   "type": "choice",
+   "name": "Library Page Style",
+   "description": "Switch between iOS 26 Pinned Grid or LastWave Native (keeps long-press pinning)",
+   "group": "Pages",
+   "default": "ios26",
+   "choices": [
+    {
+     "id": "ios26",
+     "name": "iOS 26 Pinned Grid + Recently Added"
+    },
+    {
+     "id": "native",
+     "name": "LastWave Native Default (Long-press & Pin)"
+    }
+   ]
   },
   {
    "id": "uifont",
