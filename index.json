@@ -3,15 +3,22 @@
     "id": "cupertino-music",
     "name": "Cupertino Music",
     "author": "testdevice673",
-    "version": "1.4",
-    "description": "Sleek Liquid Glass skin featuring a bold LastWave home header, smoky frosted floating pill bars, live inline player lyrics, headphone quality readout, split AirPlay/Jam pill, and customizable Liquid Glass modes.",
+    "version": "2.0",
+    "description": "iOS 26.4 Apple Music Liquid Glass skin with floating glass pill bars, customizable glass blur & accent colors, full-bleed cover-tinted albums & playlists, 3-column pinned Library grid, and two iOS 26 Now Playing screens.",
     "preview": "https://raw.githubusercontent.com/Clash-Projects/LastWaveNative-Plugins/main/skins/cupertino-music/preview.png",
-    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.4-24f6398159da.lwp",
-    "sha256": "24f6398159da5b3361f4d02502b0b7444cf9e19d7f3cea79504d72252c266d62",
-    "size": 3335369,
+    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-2.0-93cd3c53875f.lwp",
+    "sha256": "93cd3c53875f5fe32b132d0bc0fbb258284b5d27f153ea4512d5c01d9427732e",
+    "size": 3336893,
     "format": 1,
     "code": false,
     "versions": [
+      {
+        "version": "1.4",
+        "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.4-24f6398159da.lwp",
+        "sha256": "24f6398159da5b3361f4d02502b0b7444cf9e19d7f3cea79504d72252c266d62",
+        "size": 3335369,
+        "format": 1
+      },
       {
         "version": "1.3",
         "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.3-94c4e43cfaea.lwp",
