@@ -3,8 +3,8 @@
  "id": "cupertino-music",
  "name": "Cupertino Music",
  "author": "testdevice673",
- "version": "4.2",
- "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, 6-zone Liquid Mesh player backdrop, locked zero-overlap player with shining quality pill, inline lyrics, volume slider, sticky bold headers, and cover-tinted playlists.",
+ "version": "4.3",
+ "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, 6-zone Liquid Mesh player backdrop, locked zero-overlap player with shining quality pill and native Signal path, iOS 26 Library layout, and cover-tinted playlists & albums.",
  "preview": "preview.png",
  "theme": {
   "colors": {
@@ -443,7 +443,7 @@
            "borderColor": "#A6FFFFFF",
            "corner": 20,
            "padding": 6,
-           "action": "sheet:audio",
+           "action": "quality",
            "when": "quality",
            "animate": "pillShine",
            "children": [
@@ -806,7 +806,7 @@
            "borderColor": "#A6FFFFFF",
            "corner": 18,
            "padding": 5,
-           "action": "sheet:audio",
+           "action": "quality",
            "when": "quality",
            "animate": "pillShine",
            "children": [
@@ -1089,7 +1089,7 @@
         {
          "type": "stack",
          "padding": 8,
-         "action": "sheet:audio",
+         "action": "quality",
          "children": [
           {
            "type": "vector",
@@ -1381,250 +1381,6 @@
   ]
  },
  "sheets": [
-  {
-   "id": "audio",
-   "title": "Audio & Playback",
-   "look": "app",
-   "height": "fit",
-   "elements": [
-    {
-     "type": "stack",
-     "width": 1,
-     "color": "#E614161D",
-     "corner": 24,
-     "padding": 14,
-     "children": [
-      {
-       "type": "column",
-       "width": 1,
-       "gap": 14,
-       "children": [
-        {
-         "type": "text",
-         "text": "Audio Quality",
-         "textSize": 20,
-         "font": "fonts/Inter-Bold.ttf",
-         "color": "#FFFFFF",
-         "align": "start",
-         "width": 0.94
-        },
-        {
-         "type": "stack",
-         "width": 0.94,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#33FFFFFF",
-         "corner": 16,
-         "padding": 14,
-         "children": [
-          {
-           "type": "column",
-           "width": 1,
-           "gap": 6,
-           "align": "start",
-           "children": [
-            {
-             "type": "text",
-             "text": "{codec}",
-             "textSize": 16,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF",
-             "align": "start",
-             "width": 1
-            },
-            {
-             "type": "text",
-             "text": "{samplerate} kHz · {bitdepth}-bit · {bitrate} kbps",
-             "textSize": 13,
-             "font": "fonts/Inter-Medium.ttf",
-             "color": "#99FFFFFF",
-             "align": "start",
-             "width": 1,
-             "when": "lossless"
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "type": "volume",
-         "thickness": 8,
-         "color": "#FFFFFF",
-         "track": "#33FFFFFF",
-         "width": 0.94
-        },
-        {
-         "type": "row",
-         "width": 0.94,
-         "gap": 8,
-         "children": [
-          {
-           "type": "stack",
-           "weight": 1,
-           "color": "#1AFFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#33FFFFFF",
-           "corner": 14,
-           "padding": 10,
-           "action": "back_10",
-           "children": [
-            {
-             "type": "text",
-             "text": "-10s",
-             "textSize": 13,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
-            }
-           ]
-          },
-          {
-           "type": "stack",
-           "weight": 1,
-           "color": "#1AFFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#33FFFFFF",
-           "corner": 14,
-           "padding": 10,
-           "action": "forward_10",
-           "children": [
-            {
-             "type": "text",
-             "text": "+10s",
-             "textSize": 13,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
-            }
-           ]
-          },
-          {
-           "type": "stack",
-           "weight": 1,
-           "color": "#1AFFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#33FFFFFF",
-           "corner": 14,
-           "padding": 10,
-           "action": "speed",
-           "children": [
-            {
-             "type": "text",
-             "text": "{speed}x",
-             "textSize": 13,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
-            }
-           ]
-          },
-          {
-           "type": "stack",
-           "weight": 1,
-           "color": "#1AFFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#33FFFFFF",
-           "corner": 14,
-           "padding": 10,
-           "action": "sleep_timer",
-           "children": [
-            {
-             "type": "text",
-             "text": "Timer",
-             "textSize": 13,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
-            }
-           ]
-          }
-         ]
-        },
-        {
-         "type": "row",
-         "width": 0.94,
-         "gap": 8,
-         "children": [
-          {
-           "type": "stack",
-           "weight": 1,
-           "color": "#1AFFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#33FFFFFF",
-           "corner": 14,
-           "padding": 10,
-           "action": "equalizer",
-           "children": [
-            {
-             "type": "text",
-             "text": "EQ",
-             "textSize": 13,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
-            }
-           ]
-          },
-          {
-           "type": "stack",
-           "weight": 1,
-           "color": "#1AFFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#33FFFFFF",
-           "corner": 14,
-           "padding": 10,
-           "action": "auto_eq",
-           "children": [
-            {
-             "type": "text",
-             "text": "AutoEQ",
-             "textSize": 13,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
-            }
-           ]
-          },
-          {
-           "type": "stack",
-           "weight": 1,
-           "color": "#1AFFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#33FFFFFF",
-           "corner": 14,
-           "padding": 10,
-           "action": "output",
-           "children": [
-            {
-             "type": "text",
-             "text": "Output",
-             "textSize": 13,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
-            }
-           ]
-          },
-          {
-           "type": "stack",
-           "weight": 1,
-           "color": "#1AFFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#33FFFFFF",
-           "corner": 14,
-           "padding": 10,
-           "action": "jam",
-           "children": [
-            {
-             "type": "text",
-             "text": "Jam",
-             "textSize": 13,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
-            }
-           ]
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "track",
    "title": "Song Credits",
@@ -2015,14 +1771,8 @@
    "when": "$libmode=ios26",
    "blocks": [
     {
-     "type": "search",
-     "text": "Find in Library",
-     "corner": 24
-    },
-    {
-     "type": "playlists",
-     "text": "Pinned",
-     "source": "library",
+     "type": "albums",
+     "source": "top",
      "layout": "grid",
      "columns": 3,
      "gap": 12,
@@ -2047,15 +1797,6 @@
      "gap": 14,
      "corner": 14,
      "limit": 60
-    },
-    {
-     "type": "albums",
-     "text": "Albums",
-     "source": "top",
-     "layout": "row",
-     "height": 152,
-     "gap": 12,
-     "corner": 12
     },
     {
      "type": "artists",
@@ -2084,7 +1825,8 @@
      "type": "songs",
      "source": "this",
      "layout": "list",
-     "covers": false
+     "covers": true,
+     "corner": 8
     },
     {
      "type": "albums",
@@ -2437,7 +2179,7 @@
    "id": "pagewash",
    "type": "choice",
    "name": "Playlist & Album Page Style",
-   "description": "Switch between custom header or LastWave's native playlist screen",
+   "description": "Switch between iOS 26.4 centered header or LastWave's native screen",
    "group": "Pages",
    "default": "ios26",
    "choices": [
@@ -2455,13 +2197,13 @@
    "id": "libmode",
    "type": "choice",
    "name": "Library Page Style",
-   "description": "Switch between iOS 26 Pinned Grid or LastWave Native (keeps long-press pinning)",
+   "description": "iOS 26 layout shows Top Albums + Links + Playlists once; Native keeps built-in long-press menus",
    "group": "Pages",
    "default": "ios26",
    "choices": [
     {
      "id": "ios26",
-     "name": "iOS 26 Pinned Grid + Recently Added"
+     "name": "iOS 26 Library (No Duplicates)"
     },
     {
      "id": "native",
