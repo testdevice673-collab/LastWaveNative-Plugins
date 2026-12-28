@@ -3,8 +3,8 @@
  "id": "cupertino-music",
  "name": "Cupertino Music",
  "author": "testdevice673",
- "version": "3.1",
- "description": "Full iOS 26.4 Apple Music Liquid Glass rebuild with a custom Liquid Mesh GPU backdrop shader, spring artwork physics, live audio-reactive bars, word-by-word fluid lyrics, interactive Lossless & Track Info glass sheets, 3 player styles, and cover-tinted pages.",
+ "version": "4.0",
+ "description": "Flagship iOS 26.4 Apple Music Liquid Glass skin with pure 6-zone Liquid Mesh GPU backdrop, spring artwork physics, bold Apple transport controls, live inline lyrics, full fluid lyrics & queue views, sticky bold headers, and floating Liquid Glass pill bars.",
  "preview": "preview.png",
  "theme": {
   "colors": {
@@ -24,21 +24,21 @@
    "weight": 700,
    "textSize": "$lyricsize",
    "align": "$lyricalign",
-   "anchor": 0.32,
-   "gap": 20,
+   "anchor": 0.3,
+   "gap": 22,
    "lines": 0,
    "past": {
     "color": "#FFFFFF",
-    "opacity": 0.32,
-    "scale": 0.95
+    "opacity": 0.3,
+    "scale": 0.94
    },
    "current": {
     "color": "#FFFFFF"
    },
    "next": {
     "color": "#FFFFFF",
-    "opacity": 0.42,
-    "scale": 0.95
+    "opacity": 0.4,
+    "scale": 0.94
    },
    "unsung": "#66FFFFFF",
    "transition": 280,
@@ -55,7 +55,7 @@
       },
       {
        "at": 0.25,
-       "scale": 1.05,
+       "scale": 1.06,
        "y": -2.5,
        "color": "#FFFFFF"
       },
@@ -73,7 +73,7 @@
      ]
     },
     "past": {
-     "color": "#E6FFFFFF"
+     "color": "#EBFFFFFF"
     },
     "upcoming": {
      "color": "#59FFFFFF"
@@ -103,7 +103,7 @@
   "corners": "default",
   "cornerScale": 1.15,
   "outline": 0,
-  "font": "fonts/Inter-Medium.ttf",
+  "font": "fonts/Inter-Bold.ttf",
   "glass": true,
   "coverTint": true,
   "motion": "default"
@@ -116,11 +116,11 @@
   "nowPlayingColors": true
  },
  "player": {
-  "name": "iOS 26 Liquid Glass",
+  "name": "Cupertino Liquid Glass",
   "background": {
    "type": "artwork",
    "blur": 0,
-   "color": "#161920",
+   "color": "#14161A",
    "media": "$media"
   },
   "backgroundShader": {
@@ -255,8 +255,8 @@
      "x": 0.5,
      "y": 0.5,
      "width": 0.86,
-     "height": 0.93,
-     "gap": 12,
+     "height": 0.92,
+     "gap": 13,
      "align": "center",
      "arrange": "center",
      "when": "!landscape",
@@ -285,7 +285,7 @@
          "type": "stack",
          "color": "#29FFFFFF",
          "borderWidth": 0.8,
-         "borderColor": "#40FFFFFF",
+         "borderColor": "#45FFFFFF",
          "corner": 14,
          "padding": 6,
          "when": "buffering",
@@ -303,7 +303,7 @@
          "type": "stack",
          "color": "#29FFFFFF",
          "borderWidth": 0.8,
-         "borderColor": "#40FFFFFF",
+         "borderColor": "#45FFFFFF",
          "corner": 14,
          "padding": 6,
          "action": "sleep_timer",
@@ -323,7 +323,7 @@
         },
         {
          "type": "stack",
-         "color": "#38FA2D48",
+         "color": "#40FA2D48",
          "borderWidth": 0.8,
          "borderColor": "#66FFFFFF",
          "corner": 14,
@@ -379,7 +379,7 @@
       },
       {
        "type": "spacer",
-       "weight": 0.65
+       "weight": 0.55
       },
       {
        "type": "row",
@@ -412,7 +412,7 @@
            "text": "{artist}",
            "textSize": 18,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#A6FFFFFF",
+           "color": "#B3FFFFFF",
            "align": "start",
            "width": 1
           }
@@ -420,11 +420,7 @@
         },
         {
          "type": "stack",
-         "color": "#26FFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#3DFFFFFF",
-         "corner": 20,
-         "padding": 8,
+         "padding": 6,
          "action": "like",
          "on": {
           "like": "starPop"
@@ -432,20 +428,16 @@
          "children": [
           {
            "type": "vector",
-           "path": "M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z",
+           "path": "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.048
+           "width": 0.06
           }
          ]
         },
         {
          "type": "stack",
-         "color": "#26FFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#3DFFFFFF",
-         "corner": 20,
-         "padding": 8,
+         "padding": 6,
          "action": "menu",
          "children": [
           {
@@ -453,9 +445,58 @@
            "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.048
+           "width": 0.06
           }
          ]
+        }
+       ]
+      },
+      {
+       "type": "row",
+       "width": 1,
+       "gap": 6,
+       "align": "center",
+       "action": "lyrics",
+       "when": "singing",
+       "children": [
+        {
+         "type": "lyrics",
+         "width": 0.78,
+         "height": 0.044,
+         "lyrics": {
+          "style": "custom",
+          "font": "fonts/Inter-Medium.ttf",
+          "weight": 500,
+          "textSize": 16,
+          "align": "start",
+          "anchor": 0.5,
+          "gap": 0,
+          "lines": 1,
+          "past": {
+           "color": "#99FFFFFF",
+           "opacity": 0.6,
+           "scale": 0.96
+          },
+          "current": {
+           "color": "#FFFFFF"
+          },
+          "next": {
+           "color": "#99FFFFFF",
+           "opacity": 0.6,
+           "scale": 0.96
+          },
+          "unsung": "#99FFFFFF",
+          "transition": 150,
+          "bounce": 0,
+          "fade": 0
+         }
+        },
+        {
+         "type": "vector",
+         "path": "M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z",
+         "viewBox": "0 0 24 24",
+         "color": "#B3FFFFFF",
+         "width": 0.042
         }
        ]
       },
@@ -483,80 +524,77 @@
            "text": "{time}",
            "textSize": 12,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#8CFFFFFF",
+           "color": "#99FFFFFF",
            "align": "start",
            "weight": 1
           },
           {
-           "type": "stack",
-           "color": "#24FFFFFF",
-           "borderWidth": 0.7,
-           "borderColor": "#38FFFFFF",
-           "corner": 10,
-           "padding": 5,
+           "type": "row",
+           "gap": 5,
+           "align": "center",
            "action": "sheet:audio",
            "when": "quality",
            "children": [
             {
              "type": "row",
-             "gap": 5,
-             "align": "center",
+             "gap": 1.5,
+             "align": "end",
+             "when": [
+              "$eqbars",
+              "playing"
+             ],
              "children": [
               {
-               "type": "row",
-               "gap": 1.5,
-               "align": "end",
-               "when": [
-                "$eqbars",
-                "playing"
+               "type": "vector",
+               "path": "M0 24V4H6V24Z",
+               "viewBox": "0 0 6 24",
+               "color": "#CCFFFFFF",
+               "width": 0.007,
+               "origin": [
+                0.5,
+                1
                ],
-               "children": [
-                {
-                 "type": "vector",
-                 "path": "M0 24V4H6V24Z",
-                 "viewBox": "0 0 6 24",
-                 "color": "#E6FFFFFF",
-                 "width": 0.007,
-                 "origin": [
-                  0.5,
-                  1
-                 ],
-                 "animate": "bass"
-                },
-                {
-                 "type": "vector",
-                 "path": "M0 24V0H6V24Z",
-                 "viewBox": "0 0 6 24",
-                 "color": "#E6FFFFFF",
-                 "width": 0.007,
-                 "origin": [
-                  0.5,
-                  1
-                 ],
-                 "animate": "mid"
-                },
-                {
-                 "type": "vector",
-                 "path": "M0 24V6H6V24Z",
-                 "viewBox": "0 0 6 24",
-                 "color": "#E6FFFFFF",
-                 "width": 0.007,
-                 "origin": [
-                  0.5,
-                  1
-                 ],
-                 "animate": "treble"
-                }
-               ]
+               "animate": "bass"
               },
               {
-               "type": "text",
-               "text": "{quality}",
-               "textSize": 10,
-               "font": "fonts/Inter-Bold.ttf",
-               "color": "#E6FFFFFF"
+               "type": "vector",
+               "path": "M0 24V0H6V24Z",
+               "viewBox": "0 0 6 24",
+               "color": "#CCFFFFFF",
+               "width": 0.007,
+               "origin": [
+                0.5,
+                1
+               ],
+               "animate": "mid"
+              },
+              {
+               "type": "vector",
+               "path": "M0 24V6H6V24Z",
+               "viewBox": "0 0 6 24",
+               "color": "#CCFFFFFF",
+               "width": 0.007,
+               "origin": [
+                0.5,
+                1
+               ],
+               "animate": "treble"
               }
              ]
+            },
+            {
+             "type": "vector",
+             "path": "M12 3a9 9 0 0 0-9 9v7c0 1.1.9 2 2 2h4v-8H5v-1c0-3.87 3.13-7 7-7s7 3.13 7 7v1h-4v8h4c1.1 0 2-.9 2-2v-7a9 9 0 0 0-9-9z",
+             "viewBox": "0 0 24 24",
+             "color": "#B3FFFFFF",
+             "width": 0.036
+            },
+            {
+             "type": "text",
+             "text": "{quality}",
+             "textSize": 12,
+             "font": "fonts/Inter-Medium.ttf",
+             "color": "#B3FFFFFF"
             }
            ]
           },
@@ -565,7 +603,7 @@
            "text": "{duration}",
            "textSize": 12,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#8CFFFFFF",
+           "color": "#99FFFFFF",
            "align": "end",
            "weight": 1
           }
@@ -575,11 +613,11 @@
       },
       {
        "type": "spacer",
-       "weight": 0.35
+       "weight": 0.45
       },
       {
        "type": "row",
-       "width": 0.92,
+       "width": 0.94,
        "arrange": "evenly",
        "align": "center",
        "children": [
@@ -587,13 +625,16 @@
          "type": "stack",
          "padding": 10,
          "action": "previous",
+         "on": {
+          "song": "tapPop"
+         },
          "children": [
           {
            "type": "vector",
-           "path": "M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z",
+           "path": "M10.4 4.5 Q11.8 3.7 11.8 5.3 V18.7 Q11.8 20.3 10.4 19.5 L2.2 13.0 Q1.0 12.0 2.2 11.0 Z M20.8 4.5 Q22.2 3.7 22.2 5.3 V18.7 Q22.2 20.3 20.8 19.5 L12.6 13.0 Q11.4 12.0 12.6 11.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.115
+           "width": 0.132
           }
          ]
         },
@@ -609,10 +650,10 @@
          "children": [
           {
            "type": "vector",
-           "path": "M8 5.14v14l11-7-11-7z",
+           "path": "M6.5 3.8 Q6.5 2.2 8.0 3.0 L20.2 10.6 Q21.6 11.5 20.2 12.4 L8.0 20.0 Q6.5 20.8 6.5 19.2 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.145
+           "width": 0.165
           }
          ]
         },
@@ -628,10 +669,10 @@
          "children": [
           {
            "type": "vector",
-           "path": "M6 4h4v16H6V4zm8 0h4v16h-4V4z",
+           "path": "M6.0 3.0 H8.0 Q9.8 3.0 9.8 4.8 V19.2 Q9.8 21.0 8.0 21.0 H6.0 Q4.2 21.0 4.2 19.2 V4.8 Q4.2 3.0 6.0 3.0 Z M16.0 3.0 H18.0 Q19.8 3.0 19.8 4.8 V19.2 Q19.8 21.0 18.0 21.0 H16.0 Q14.2 21.0 14.2 19.2 V4.8 Q14.2 3.0 16.0 3.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.145
+           "width": 0.165
           }
          ]
         },
@@ -639,13 +680,16 @@
          "type": "stack",
          "padding": 10,
          "action": "next",
+         "on": {
+          "song": "tapPop"
+         },
          "children": [
           {
            "type": "vector",
-           "path": "M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z",
+           "path": "M3.2 4.5 Q1.8 3.7 1.8 5.3 V18.7 Q1.8 20.3 3.2 19.5 L11.4 13.0 Q12.6 12.0 11.4 11.0 Z M13.6 4.5 Q12.2 3.7 12.2 5.3 V18.7 Q12.2 20.3 13.6 19.5 L21.8 13.0 Q23.0 12.0 21.8 11.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.115
+           "width": 0.132
           }
          ]
         }
@@ -653,19 +697,7 @@
       },
       {
        "type": "spacer",
-       "weight": 0.35
-      },
-      {
-       "type": "volume",
-       "thickness": 6,
-       "color": "#E6FFFFFF",
-       "track": "#38FFFFFF",
-       "width": 1,
-       "when": "$volslider"
-      },
-      {
-       "type": "spacer",
-       "weight": 0.3
+       "weight": 0.65
       },
       {
        "type": "row",
@@ -680,10 +712,10 @@
          "children": [
           {
            "type": "vector",
-           "path": "M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12zM8 10h2v2H8v-2zm6 0h2v2h-2v-2z",
+           "path": "M5.5 3 H18.5 Q21.5 3 21.5 6 V14.5 Q21.5 17.5 18.5 17.5 H9.6 L5.2 21.2 Q4.2 22 4.2 20.7 V17.4 Q2.5 16.9 2.5 14.5 V6 Q2.5 3 5.5 3 Z M5.7 5.2 Q4.7 5.2 4.7 6.2 V14.3 Q4.7 15.3 5.7 15.3 H18.3 Q19.3 15.3 19.3 14.3 V6.2 Q19.3 5.2 18.3 5.2 Z M7.7 7.4 H11.0 V10.7 Q11.0 12.6 8.9 13.6 L8.1 12.5 Q9.4 11.9 9.5 10.7 H7.7 Z M12.9 7.4 H16.2 V10.7 Q16.2 12.6 14.1 13.6 L13.3 12.5 Q14.6 11.9 14.7 10.7 H12.9 Z",
            "viewBox": "0 0 24 24",
-           "color": "#CCFFFFFF",
-           "width": 0.064
+           "color": "#D9FFFFFF",
+           "width": 0.068
           }
          ]
         },
@@ -692,12 +724,12 @@
          "color": "#26FFFFFF",
          "borderWidth": 0.9,
          "borderColor": "#45FFFFFF",
-         "corner": 24,
+         "corner": 26,
          "padding": 5,
          "children": [
           {
            "type": "row",
-           "gap": 16,
+           "gap": 18,
            "align": "center",
            "padding": 4,
            "children": [
@@ -711,7 +743,7 @@
                "path": "M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0-4a6 6 0 0 0-6 6c0 1.66.68 3.16 1.76 4.24l1.42-1.42A3.99 3.99 0 0 1 8 12a4 4 0 0 1 8 0c0 1.1-.45 2.1-1.18 2.82l1.42 1.42A5.98 5.98 0 0 0 18 12a6 6 0 0 0-6-6zm0-4C6.48 2 2 6.48 2 12c0 2.76 1.12 5.26 2.93 7.07l1.41-1.41A7.96 7.96 0 0 1 4 12c0-4.42 3.58-8 8-8s8 3.58 8 8c0 2.21-.9 4.21-2.34 5.66l1.41 1.41A9.97 9.97 0 0 0 22 12c0-5.52-4.48-10-10-10zm-3 18h6l-3-3-3 3z",
                "viewBox": "0 0 24 24",
                "color": "#FFFFFF",
-               "width": 0.058
+               "width": 0.06
               }
              ]
             },
@@ -719,7 +751,7 @@
              "type": "box",
              "width": 0.003,
              "height": 0.026,
-             "color": "#40FFFFFF"
+             "color": "#45FFFFFF"
             },
             {
              "type": "stack",
@@ -728,10 +760,10 @@
              "children": [
               {
                "type": "vector",
-               "path": "M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z",
+               "path": "M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",
                "viewBox": "0 0 24 24",
                "color": "#FFFFFF",
-               "width": 0.058
+               "width": 0.06
               }
              ]
             }
@@ -748,10 +780,24 @@
            "type": "vector",
            "path": "M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z",
            "viewBox": "0 0 24 24",
-           "color": "#CCFFFFFF",
-           "width": 0.064
+           "color": "#D9FFFFFF",
+           "width": 0.068
           }
          ]
+        }
+       ]
+      },
+      {
+       "type": "stack",
+       "padding": 2,
+       "action": "output",
+       "children": [
+        {
+         "type": "text",
+         "text": "{$devicename}",
+         "textSize": 13,
+         "font": "fonts/Inter-Medium.ttf",
+         "color": "#8CFFFFFF"
         }
        ]
       }
@@ -821,7 +867,7 @@
              "text": "{artist}",
              "textSize": 17,
              "font": "fonts/Inter-Medium.ttf",
-             "color": "#A6FFFFFF",
+             "color": "#B3FFFFFF",
              "align": "start",
              "width": 1
             }
@@ -829,11 +875,7 @@
           },
           {
            "type": "stack",
-           "color": "#26FFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#3DFFFFFF",
-           "corner": 20,
-           "padding": 7,
+           "padding": 6,
            "action": "like",
            "on": {
             "like": "starPop"
@@ -841,20 +883,16 @@
            "children": [
             {
              "type": "vector",
-             "path": "M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z",
+             "path": "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z",
              "viewBox": "0 0 24 24",
              "color": "#FFFFFF",
-             "width": 0.026
+             "width": 0.032
             }
            ]
           },
           {
            "type": "stack",
-           "color": "#26FFFFFF",
-           "borderWidth": 0.8,
-           "borderColor": "#3DFFFFFF",
-           "corner": 20,
-           "padding": 7,
+           "padding": 6,
            "action": "menu",
            "children": [
             {
@@ -862,7 +900,7 @@
              "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
              "viewBox": "0 0 24 24",
              "color": "#FFFFFF",
-             "width": 0.026
+             "width": 0.032
             }
            ]
           }
@@ -887,24 +925,30 @@
            "text": "{time}",
            "textSize": 12,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#8CFFFFFF",
+           "color": "#99FFFFFF",
            "align": "start",
            "weight": 1
           },
           {
-           "type": "stack",
-           "color": "#24FFFFFF",
-           "corner": 8,
-           "padding": 4,
+           "type": "row",
+           "gap": 4,
+           "align": "center",
            "action": "sheet:audio",
            "when": "quality",
            "children": [
             {
+             "type": "vector",
+             "path": "M12 3a9 9 0 0 0-9 9v7c0 1.1.9 2 2 2h4v-8H5v-1c0-3.87 3.13-7 7-7s7 3.13 7 7v1h-4v8h4c1.1 0 2-.9 2-2v-7a9 9 0 0 0-9-9z",
+             "viewBox": "0 0 24 24",
+             "color": "#B3FFFFFF",
+             "width": 0.02
+            },
+            {
              "type": "text",
              "text": "{quality}",
-             "textSize": 10,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#E6FFFFFF"
+             "textSize": 11,
+             "font": "fonts/Inter-Medium.ttf",
+             "color": "#B3FFFFFF"
             }
            ]
           },
@@ -913,7 +957,7 @@
            "text": "{duration}",
            "textSize": 12,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#8CFFFFFF",
+           "color": "#99FFFFFF",
            "align": "end",
            "weight": 1
           }
@@ -932,10 +976,10 @@
            "children": [
             {
              "type": "vector",
-             "path": "M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12zM8 10h2v2H8v-2zm6 0h2v2h-2v-2z",
+             "path": "M5.5 3 H18.5 Q21.5 3 21.5 6 V14.5 Q21.5 17.5 18.5 17.5 H9.6 L5.2 21.2 Q4.2 22 4.2 20.7 V17.4 Q2.5 16.9 2.5 14.5 V6 Q2.5 3 5.5 3 Z M5.7 5.2 Q4.7 5.2 4.7 6.2 V14.3 Q4.7 15.3 5.7 15.3 H18.3 Q19.3 15.3 19.3 14.3 V6.2 Q19.3 5.2 18.3 5.2 Z M7.7 7.4 H11.0 V10.7 Q11.0 12.6 8.9 13.6 L8.1 12.5 Q9.4 11.9 9.5 10.7 H7.7 Z M12.9 7.4 H16.2 V10.7 Q16.2 12.6 14.1 13.6 L13.3 12.5 Q14.6 11.9 14.7 10.7 H12.9 Z",
              "viewBox": "0 0 24 24",
-             "color": "#CCFFFFFF",
-             "width": 0.032
+             "color": "#D9FFFFFF",
+             "width": 0.036
             }
            ]
           },
@@ -946,10 +990,10 @@
            "children": [
             {
              "type": "vector",
-             "path": "M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z",
+             "path": "M10.4 4.5 Q11.8 3.7 11.8 5.3 V18.7 Q11.8 20.3 10.4 19.5 L2.2 13.0 Q1.0 12.0 2.2 11.0 Z M20.8 4.5 Q22.2 3.7 22.2 5.3 V18.7 Q22.2 20.3 20.8 19.5 L12.6 13.0 Q11.4 12.0 12.6 11.0 Z",
              "viewBox": "0 0 24 24",
              "color": "#FFFFFF",
-             "width": 0.055
+             "width": 0.064
             }
            ]
           },
@@ -961,10 +1005,10 @@
            "children": [
             {
              "type": "vector",
-             "path": "M8 5.14v14l11-7-11-7z",
+             "path": "M6.5 3.8 Q6.5 2.2 8.0 3.0 L20.2 10.6 Q21.6 11.5 20.2 12.4 L8.0 20.0 Q6.5 20.8 6.5 19.2 Z",
              "viewBox": "0 0 24 24",
              "color": "#FFFFFF",
-             "width": 0.072
+             "width": 0.08
             }
            ]
           },
@@ -976,10 +1020,10 @@
            "children": [
             {
              "type": "vector",
-             "path": "M6 4h4v16H6V4zm8 0h4v16h-4V4z",
+             "path": "M6.0 3.0 H8.0 Q9.8 3.0 9.8 4.8 V19.2 Q9.8 21.0 8.0 21.0 H6.0 Q4.2 21.0 4.2 19.2 V4.8 Q4.2 3.0 6.0 3.0 Z M16.0 3.0 H18.0 Q19.8 3.0 19.8 4.8 V19.2 Q19.8 21.0 18.0 21.0 H16.0 Q14.2 21.0 14.2 19.2 V4.8 Q14.2 3.0 16.0 3.0 Z",
              "viewBox": "0 0 24 24",
              "color": "#FFFFFF",
-             "width": 0.072
+             "width": 0.08
             }
            ]
           },
@@ -990,10 +1034,10 @@
            "children": [
             {
              "type": "vector",
-             "path": "M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z",
+             "path": "M3.2 4.5 Q1.8 3.7 1.8 5.3 V18.7 Q1.8 20.3 3.2 19.5 L11.4 13.0 Q12.6 12.0 11.4 11.0 Z M13.6 4.5 Q12.2 3.7 12.2 5.3 V18.7 Q12.2 20.3 13.6 19.5 L21.8 13.0 Q23.0 12.0 21.8 11.0 Z",
              "viewBox": "0 0 24 24",
              "color": "#FFFFFF",
-             "width": 0.055
+             "width": 0.064
             }
            ]
           },
@@ -1006,8 +1050,8 @@
              "type": "vector",
              "path": "M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z",
              "viewBox": "0 0 24 24",
-             "color": "#CCFFFFFF",
-             "width": 0.032
+             "color": "#D9FFFFFF",
+             "width": 0.036
             }
            ]
           }
@@ -1024,7 +1068,7 @@
      "x": 0.5,
      "y": 0.5,
      "width": 0.88,
-     "height": 0.92,
+     "height": 0.93,
      "gap": 12,
      "align": "center",
      "children": [
@@ -1036,8 +1080,8 @@
        "children": [
         {
          "type": "artwork",
-         "width": 0.14,
-         "corner": 8
+         "width": 0.145,
+         "corner": 9
         },
         {
          "type": "column",
@@ -1060,7 +1104,7 @@
            "text": "{artist}",
            "textSize": 14,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#99FFFFFF",
+           "color": "#A6FFFFFF",
            "align": "start",
            "width": 1
           }
@@ -1070,7 +1114,7 @@
          "type": "stack",
          "color": "#26FFFFFF",
          "borderWidth": 0.8,
-         "borderColor": "#3DFFFFFF",
+         "borderColor": "#40FFFFFF",
          "corner": 18,
          "padding": 7,
          "action": "lyrics_offset",
@@ -1088,7 +1132,25 @@
          "type": "stack",
          "color": "#26FFFFFF",
          "borderWidth": 0.8,
-         "borderColor": "#3DFFFFFF",
+         "borderColor": "#40FFFFFF",
+         "corner": 18,
+         "padding": 7,
+         "action": "lyrics_source",
+         "children": [
+          {
+           "type": "vector",
+           "path": "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z",
+           "viewBox": "0 0 24 24",
+           "color": "#E6FFFFFF",
+           "width": 0.044
+          }
+         ]
+        },
+        {
+         "type": "stack",
+         "color": "#26FFFFFF",
+         "borderWidth": 0.8,
+         "borderColor": "#40FFFFFF",
          "corner": 18,
          "padding": 7,
          "action": "lyrics_share",
@@ -1112,20 +1174,65 @@
        "height": 1
       },
       {
-       "type": "progress",
-       "style": "bar",
-       "seek": true,
-       "thickness": 5,
-       "color": "#D9FFFFFF",
-       "track": "#30FFFFFF",
-       "width": 1
+       "type": "column",
+       "width": 1,
+       "gap": 4,
+       "children": [
+        {
+         "type": "progress",
+         "style": "bar",
+         "seek": true,
+         "thickness": 6,
+         "color": "#E6FFFFFF",
+         "track": "#33FFFFFF",
+         "width": 1
+        },
+        {
+         "type": "row",
+         "width": 1,
+         "children": [
+          {
+           "type": "time",
+           "text": "{time}",
+           "textSize": 11,
+           "font": "fonts/Inter-Medium.ttf",
+           "color": "#8CFFFFFF",
+           "align": "start",
+           "weight": 1
+          },
+          {
+           "type": "time",
+           "text": "{duration}",
+           "textSize": 11,
+           "font": "fonts/Inter-Medium.ttf",
+           "color": "#8CFFFFFF",
+           "align": "end",
+           "weight": 1
+          }
+         ]
+        }
+       ]
       },
       {
        "type": "row",
-       "width": 0.8,
+       "width": 0.94,
        "arrange": "evenly",
        "align": "center",
        "children": [
+        {
+         "type": "stack",
+         "padding": 8,
+         "action": "sheet:audio",
+         "children": [
+          {
+           "type": "vector",
+           "path": "M12 3a9 9 0 0 0-9 9v7c0 1.1.9 2 2 2h4v-8H5v-1c0-3.87 3.13-7 7-7s7 3.13 7 7v1h-4v8h4c1.1 0 2-.9 2-2v-7a9 9 0 0 0-9-9z",
+           "viewBox": "0 0 24 24",
+           "color": "#B3FFFFFF",
+           "width": 0.056
+          }
+         ]
+        },
         {
          "type": "stack",
          "padding": 8,
@@ -1133,10 +1240,10 @@
          "children": [
           {
            "type": "vector",
-           "path": "M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z",
+           "path": "M10.4 4.5 Q11.8 3.7 11.8 5.3 V18.7 Q11.8 20.3 10.4 19.5 L2.2 13.0 Q1.0 12.0 2.2 11.0 Z M20.8 4.5 Q22.2 3.7 22.2 5.3 V18.7 Q22.2 20.3 20.8 19.5 L12.6 13.0 Q11.4 12.0 12.6 11.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.09
+           "width": 0.105
           }
          ]
         },
@@ -1152,10 +1259,10 @@
          "children": [
           {
            "type": "vector",
-           "path": "M8 5.14v14l11-7-11-7z",
+           "path": "M6.5 3.8 Q6.5 2.2 8.0 3.0 L20.2 10.6 Q21.6 11.5 20.2 12.4 L8.0 20.0 Q6.5 20.8 6.5 19.2 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.12
+           "width": 0.135
           }
          ]
         },
@@ -1171,10 +1278,10 @@
          "children": [
           {
            "type": "vector",
-           "path": "M6 4h4v16H6V4zm8 0h4v16h-4V4z",
+           "path": "M6.0 3.0 H8.0 Q9.8 3.0 9.8 4.8 V19.2 Q9.8 21.0 8.0 21.0 H6.0 Q4.2 21.0 4.2 19.2 V4.8 Q4.2 3.0 6.0 3.0 Z M16.0 3.0 H18.0 Q19.8 3.0 19.8 4.8 V19.2 Q19.8 21.0 18.0 21.0 H16.0 Q14.2 21.0 14.2 19.2 V4.8 Q14.2 3.0 16.0 3.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.12
+           "width": 0.135
           }
          ]
         },
@@ -1185,10 +1292,24 @@
          "children": [
           {
            "type": "vector",
-           "path": "M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z",
+           "path": "M3.2 4.5 Q1.8 3.7 1.8 5.3 V18.7 Q1.8 20.3 3.2 19.5 L11.4 13.0 Q12.6 12.0 11.4 11.0 Z M13.6 4.5 Q12.2 3.7 12.2 5.3 V18.7 Q12.2 20.3 13.6 19.5 L21.8 13.0 Q23.0 12.0 21.8 11.0 Z",
            "viewBox": "0 0 24 24",
            "color": "#FFFFFF",
-           "width": 0.09
+           "width": 0.105
+          }
+         ]
+        },
+        {
+         "type": "stack",
+         "padding": 8,
+         "action": "queue",
+         "children": [
+          {
+           "type": "vector",
+           "path": "M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z",
+           "viewBox": "0 0 24 24",
+           "color": "#B3FFFFFF",
+           "width": 0.056
           }
          ]
         }
@@ -1203,7 +1324,7 @@
      "x": 0.5,
      "y": 0.5,
      "width": 0.88,
-     "height": 0.92,
+     "height": 0.93,
      "gap": 12,
      "align": "center",
      "children": [
@@ -1215,8 +1336,8 @@
        "children": [
         {
          "type": "artwork",
-         "width": 0.14,
-         "corner": 8
+         "width": 0.145,
+         "corner": 9
         },
         {
          "type": "column",
@@ -1239,7 +1360,7 @@
            "text": "{artist}",
            "textSize": 14,
            "font": "fonts/Inter-Medium.ttf",
-           "color": "#99FFFFFF",
+           "color": "#A6FFFFFF",
            "align": "start",
            "width": 1
           }
@@ -1273,7 +1394,7 @@
          "type": "stack",
          "color": "#26FFFFFF",
          "borderWidth": 0.8,
-         "borderColor": "#3DFFFFFF",
+         "borderColor": "#40FFFFFF",
          "corner": 16,
          "padding": 8,
          "action": "shuffle",
@@ -1291,7 +1412,7 @@
          "type": "stack",
          "color": "#26FFFFFF",
          "borderWidth": 0.8,
-         "borderColor": "#3DFFFFFF",
+         "borderColor": "#40FFFFFF",
          "corner": 16,
          "padding": 8,
          "action": "repeat",
@@ -1312,954 +1433,86 @@
        "width": 1,
        "weight": 1,
        "height": 1
+      },
+      {
+       "type": "row",
+       "width": 0.84,
+       "arrange": "evenly",
+       "align": "center",
+       "children": [
+        {
+         "type": "stack",
+         "padding": 8,
+         "action": "previous",
+         "children": [
+          {
+           "type": "vector",
+           "path": "M10.4 4.5 Q11.8 3.7 11.8 5.3 V18.7 Q11.8 20.3 10.4 19.5 L2.2 13.0 Q1.0 12.0 2.2 11.0 Z M20.8 4.5 Q22.2 3.7 22.2 5.3 V18.7 Q22.2 20.3 20.8 19.5 L12.6 13.0 Q11.4 12.0 12.6 11.0 Z",
+           "viewBox": "0 0 24 24",
+           "color": "#FFFFFF",
+           "width": 0.105
+          }
+         ]
+        },
+        {
+         "type": "stack",
+         "padding": 8,
+         "action": "play",
+         "when": "paused",
+         "on": {
+          "play": "tapPop",
+          "pause": "tapPop"
+         },
+         "children": [
+          {
+           "type": "vector",
+           "path": "M6.5 3.8 Q6.5 2.2 8.0 3.0 L20.2 10.6 Q21.6 11.5 20.2 12.4 L8.0 20.0 Q6.5 20.8 6.5 19.2 Z",
+           "viewBox": "0 0 24 24",
+           "color": "#FFFFFF",
+           "width": 0.135
+          }
+         ]
+        },
+        {
+         "type": "stack",
+         "padding": 8,
+         "action": "play",
+         "when": "playing",
+         "on": {
+          "play": "tapPop",
+          "pause": "tapPop"
+         },
+         "children": [
+          {
+           "type": "vector",
+           "path": "M6.0 3.0 H8.0 Q9.8 3.0 9.8 4.8 V19.2 Q9.8 21.0 8.0 21.0 H6.0 Q4.2 21.0 4.2 19.2 V4.8 Q4.2 3.0 6.0 3.0 Z M16.0 3.0 H18.0 Q19.8 3.0 19.8 4.8 V19.2 Q19.8 21.0 18.0 21.0 H16.0 Q14.2 21.0 14.2 19.2 V4.8 Q14.2 3.0 16.0 3.0 Z",
+           "viewBox": "0 0 24 24",
+           "color": "#FFFFFF",
+           "width": 0.135
+          }
+         ]
+        },
+        {
+         "type": "stack",
+         "padding": 8,
+         "action": "next",
+         "children": [
+          {
+           "type": "vector",
+           "path": "M3.2 4.5 Q1.8 3.7 1.8 5.3 V18.7 Q1.8 20.3 3.2 19.5 L11.4 13.0 Q12.6 12.0 11.4 11.0 Z M13.6 4.5 Q12.2 3.7 12.2 5.3 V18.7 Q12.2 20.3 13.6 19.5 L21.8 13.0 Q23.0 12.0 21.8 11.0 Z",
+           "viewBox": "0 0 24 24",
+           "color": "#FFFFFF",
+           "width": 0.105
+          }
+         ]
+        }
+       ]
       }
      ]
     }
    ]
   ]
  },
- "players": [
-  {
-   "id": "full-art",
-   "name": "Animated Full Art",
-   "background": {
-    "type": "artwork",
-    "blur": 0,
-    "color": "#000000",
-    "media": "$media"
-   },
-   "foreground": "#FFFFFF",
-   "accent": "#FFFFFF",
-   "artwork": {
-    "shape": "rounded",
-    "corner": 16,
-    "size": 0.86,
-    "media": "$media"
-   },
-   "animations": {
-    "tapPop": {
-     "seconds": 0.34,
-     "easing": "ease-out",
-     "keyframes": [
-      {
-       "scale": 1
-      },
-      {
-       "at": 0.25,
-       "scale": 0.84
-      },
-      {
-       "at": 0.65,
-       "scale": 1.07
-      },
-      {
-       "scale": 1
-      }
-     ]
-    },
-    "songRise": {
-     "seconds": 0.38,
-     "easing": "ease-out",
-     "keyframes": [
-      {
-       "y": 14,
-       "opacity": 0
-      },
-      {
-       "y": 0,
-       "opacity": 1
-      }
-     ]
-    }
-   },
-   "pages": [
-    [
-     {
-      "type": "column",
-      "x": 0.5,
-      "y": 0.5,
-      "width": 0.92,
-      "height": 0.94,
-      "gap": 10,
-      "align": "center",
-      "children": [
-       {
-        "type": "stack",
-        "width": 0.12,
-        "height": 0.006,
-        "color": "#73FFFFFF",
-        "corner": 10,
-        "action": "collapse"
-       },
-       {
-        "type": "spacer",
-        "weight": 1
-       },
-       {
-        "type": "stack",
-        "width": 1,
-        "color": "#A60E1016",
-        "borderWidth": 1,
-        "borderColor": "#40FFFFFF",
-        "corner": 28,
-        "padding": 18,
-        "children": [
-         {
-          "type": "column",
-          "width": 1,
-          "gap": 12,
-          "align": "center",
-          "children": [
-           {
-            "type": "row",
-            "width": 1,
-            "gap": 10,
-            "align": "center",
-            "children": [
-             {
-              "type": "column",
-              "weight": 1,
-              "gap": 2,
-              "align": "start",
-              "action": "sheet:track",
-              "enter": {
-               "animation": "songRise",
-               "eachSong": true
-              },
-              "children": [
-               {
-                "type": "text",
-                "text": "{title}",
-                "textSize": 21,
-                "font": "fonts/Inter-Bold.ttf",
-                "color": "#FFFFFF",
-                "align": "start",
-                "width": 1
-               },
-               {
-                "type": "text",
-                "text": "{artist}",
-                "textSize": 16,
-                "font": "fonts/Inter-Medium.ttf",
-                "color": "#B3FFFFFF",
-                "align": "start",
-                "width": 1
-               }
-              ]
-             },
-             {
-              "type": "stack",
-              "color": "#26FFFFFF",
-              "borderWidth": 0.8,
-              "borderColor": "#3DFFFFFF",
-              "corner": 18,
-              "padding": 7,
-              "action": "like",
-              "children": [
-               {
-                "type": "vector",
-                "path": "M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z",
-                "viewBox": "0 0 24 24",
-                "color": "#FFFFFF",
-                "width": 0.045
-               }
-              ]
-             },
-             {
-              "type": "stack",
-              "color": "#26FFFFFF",
-              "borderWidth": 0.8,
-              "borderColor": "#3DFFFFFF",
-              "corner": 18,
-              "padding": 7,
-              "action": "menu",
-              "children": [
-               {
-                "type": "vector",
-                "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
-                "viewBox": "0 0 24 24",
-                "color": "#FFFFFF",
-                "width": 0.045
-               }
-              ]
-             }
-            ]
-           },
-           {
-            "type": "column",
-            "width": 1,
-            "gap": 6,
-            "children": [
-             {
-              "type": "progress",
-              "style": "bar",
-              "seek": true,
-              "thickness": 6,
-              "color": "#E6FFFFFF",
-              "track": "#38FFFFFF",
-              "width": 1
-             },
-             {
-              "type": "row",
-              "width": 1,
-              "align": "center",
-              "children": [
-               {
-                "type": "time",
-                "text": "{time}",
-                "textSize": 11,
-                "font": "fonts/Inter-Medium.ttf",
-                "color": "#99FFFFFF",
-                "align": "start",
-                "weight": 1
-               },
-               {
-                "type": "stack",
-                "color": "#24FFFFFF",
-                "corner": 8,
-                "padding": 4,
-                "action": "sheet:audio",
-                "when": "quality",
-                "children": [
-                 {
-                  "type": "text",
-                  "text": "{quality}",
-                  "textSize": 10,
-                  "font": "fonts/Inter-Bold.ttf",
-                  "color": "#E6FFFFFF"
-                 }
-                ]
-               },
-               {
-                "type": "time",
-                "text": "{duration}",
-                "textSize": 11,
-                "font": "fonts/Inter-Medium.ttf",
-                "color": "#99FFFFFF",
-                "align": "end",
-                "weight": 1
-               }
-              ]
-             }
-            ]
-           },
-           {
-            "type": "row",
-            "width": 0.94,
-            "arrange": "evenly",
-            "align": "center",
-            "children": [
-             {
-              "type": "stack",
-              "padding": 8,
-              "action": "lyrics",
-              "children": [
-               {
-                "type": "vector",
-                "path": "M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12zM8 10h2v2H8v-2zm6 0h2v2h-2v-2z",
-                "viewBox": "0 0 24 24",
-                "color": "#CCFFFFFF",
-                "width": 0.056
-               }
-              ]
-             },
-             {
-              "type": "stack",
-              "padding": 8,
-              "action": "previous",
-              "children": [
-               {
-                "type": "vector",
-                "path": "M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z",
-                "viewBox": "0 0 24 24",
-                "color": "#FFFFFF",
-                "width": 0.095
-               }
-              ]
-             },
-             {
-              "type": "stack",
-              "padding": 8,
-              "action": "play",
-              "when": "paused",
-              "on": {
-               "play": "tapPop",
-               "pause": "tapPop"
-              },
-              "children": [
-               {
-                "type": "vector",
-                "path": "M8 5.14v14l11-7-11-7z",
-                "viewBox": "0 0 24 24",
-                "color": "#FFFFFF",
-                "width": 0.125
-               }
-              ]
-             },
-             {
-              "type": "stack",
-              "padding": 8,
-              "action": "play",
-              "when": "playing",
-              "on": {
-               "play": "tapPop",
-               "pause": "tapPop"
-              },
-              "children": [
-               {
-                "type": "vector",
-                "path": "M6 4h4v16H6V4zm8 0h4v16h-4V4z",
-                "viewBox": "0 0 24 24",
-                "color": "#FFFFFF",
-                "width": 0.125
-               }
-              ]
-             },
-             {
-              "type": "stack",
-              "padding": 8,
-              "action": "next",
-              "children": [
-               {
-                "type": "vector",
-                "path": "M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z",
-                "viewBox": "0 0 24 24",
-                "color": "#FFFFFF",
-                "width": 0.095
-               }
-              ]
-             },
-             {
-              "type": "stack",
-              "padding": 8,
-              "action": "queue",
-              "children": [
-               {
-                "type": "vector",
-                "path": "M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z",
-                "viewBox": "0 0 24 24",
-                "color": "#CCFFFFFF",
-                "width": 0.056
-               }
-              ]
-             }
-            ]
-           }
-          ]
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "type": "column",
-      "x": 0.5,
-      "y": 0.5,
-      "width": 0.88,
-      "height": 0.9,
-      "gap": 12,
-      "align": "center",
-      "children": [
-       {
-        "type": "stack",
-        "width": 1,
-        "weight": 1,
-        "height": 1,
-        "color": "#990E1016",
-        "borderWidth": 0.8,
-        "borderColor": "#33FFFFFF",
-        "corner": 24,
-        "padding": 16,
-        "children": [
-         {
-          "type": "lyrics",
-          "width": 1,
-          "height": 1
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "type": "column",
-      "x": 0.5,
-      "y": 0.5,
-      "width": 0.88,
-      "height": 0.9,
-      "gap": 12,
-      "align": "center",
-      "children": [
-       {
-        "type": "stack",
-        "width": 1,
-        "weight": 1,
-        "height": 1,
-        "color": "#990E1016",
-        "borderWidth": 0.8,
-        "borderColor": "#33FFFFFF",
-        "corner": 24,
-        "padding": 16,
-        "children": [
-         {
-          "type": "queue",
-          "width": 1,
-          "height": 1
-         }
-        ]
-       }
-      ]
-     }
-    ]
-   ]
-  },
-  {
-   "id": "live-lyrics",
-   "name": "iOS 26 + Live Lyrics",
-   "background": {
-    "type": "artwork",
-    "blur": 0,
-    "color": "#14161A",
-    "media": "$media"
-   },
-   "backgroundShader": {
-    "file": "shaders/apple_mesh.agsl",
-    "uniforms": {
-     "vibrancy": "$meshvib",
-     "dim": "$meshdim"
-    }
-   },
-   "foreground": "#FFFFFF",
-   "accent": "#FFFFFF",
-   "artwork": {
-    "shape": "rounded",
-    "corner": 16,
-    "size": 0.86,
-    "media": "$media"
-   },
-   "animations": {
-    "tapPop": {
-     "seconds": 0.34,
-     "easing": "ease-out",
-     "keyframes": [
-      {
-       "scale": 1
-      },
-      {
-       "at": 0.25,
-       "scale": 0.84
-      },
-      {
-       "at": 0.65,
-       "scale": 1.07
-      },
-      {
-       "scale": 1
-      }
-     ]
-    },
-    "starPop": {
-     "seconds": 0.45,
-     "easing": "back-out",
-     "keyframes": [
-      {
-       "scale": 1,
-       "rotate": 0
-      },
-      {
-       "at": 0.25,
-       "scale": 1.38,
-       "rotate": -12
-      },
-      {
-       "at": 0.6,
-       "scale": 0.92,
-       "rotate": 6
-      },
-      {
-       "scale": 1,
-       "rotate": 0
-      }
-     ]
-    },
-    "songRise": {
-     "seconds": 0.38,
-     "easing": "ease-out",
-     "keyframes": [
-      {
-       "y": 14,
-       "opacity": 0
-      },
-      {
-       "y": 0,
-       "opacity": 1
-      }
-     ]
-    }
-   },
-   "pages": [
-    [
-     {
-      "type": "column",
-      "x": 0.5,
-      "y": 0.5,
-      "width": 0.86,
-      "height": 0.92,
-      "gap": 11,
-      "align": "center",
-      "arrange": "center",
-      "children": [
-       {
-        "type": "spacer",
-        "weight": 0.25
-       },
-       {
-        "type": "stack",
-        "align": "center",
-        "states": [
-         {
-          "when": "paused",
-          "scale": 0.84,
-          "transition": {
-           "stiffness": 180,
-           "damping": 0.72
-          }
-         }
-        ],
-        "children": [
-         {
-          "type": "artwork",
-          "width": 0.85,
-          "corner": 16
-         }
-        ]
-       },
-       {
-        "type": "spacer",
-        "weight": 0.45
-       },
-       {
-        "type": "row",
-        "width": 1,
-        "gap": 10,
-        "align": "center",
-        "children": [
-         {
-          "type": "column",
-          "weight": 1,
-          "gap": 2,
-          "align": "start",
-          "action": "sheet:track",
-          "enter": {
-           "animation": "songRise",
-           "eachSong": true
-          },
-          "children": [
-           {
-            "type": "text",
-            "text": "{title}",
-            "textSize": 22,
-            "font": "fonts/Inter-Bold.ttf",
-            "color": "#FFFFFF",
-            "align": "start",
-            "width": 1
-           },
-           {
-            "type": "text",
-            "text": "{artist}",
-            "textSize": 18,
-            "font": "fonts/Inter-Medium.ttf",
-            "color": "#B3FFFFFF",
-            "align": "start",
-            "width": 1
-           }
-          ]
-         },
-         {
-          "type": "stack",
-          "padding": 6,
-          "action": "like",
-          "on": {
-           "like": "starPop"
-          },
-          "children": [
-           {
-            "type": "vector",
-            "path": "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z",
-            "viewBox": "0 0 24 24",
-            "color": "#FFFFFF",
-            "width": 0.06
-           }
-          ]
-         },
-         {
-          "type": "stack",
-          "padding": 6,
-          "action": "menu",
-          "children": [
-           {
-            "type": "vector",
-            "path": "M6 10c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm12 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm-6 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z",
-            "viewBox": "0 0 24 24",
-            "color": "#FFFFFF",
-            "width": 0.06
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "row",
-        "width": 1,
-        "gap": 6,
-        "align": "center",
-        "action": "lyrics",
-        "when": "singing",
-        "children": [
-         {
-          "type": "lyrics",
-          "width": 0.78,
-          "height": 0.044,
-          "lyrics": {
-           "style": "custom",
-           "font": "fonts/Inter-Medium.ttf",
-           "weight": 500,
-           "textSize": 16,
-           "align": "start",
-           "anchor": 0.5,
-           "gap": 0,
-           "lines": 1,
-           "past": {
-            "color": "#99FFFFFF",
-            "opacity": 0.6,
-            "scale": 0.96
-           },
-           "current": {
-            "color": "#FFFFFF"
-           },
-           "next": {
-            "color": "#99FFFFFF",
-            "opacity": 0.6,
-            "scale": 0.96
-           },
-           "unsung": "#99FFFFFF",
-           "transition": 150,
-           "bounce": 0,
-           "fade": 0
-          }
-         },
-         {
-          "type": "vector",
-          "path": "M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z",
-          "viewBox": "0 0 24 24",
-          "color": "#B3FFFFFF",
-          "width": 0.042
-         }
-        ]
-       },
-       {
-        "type": "column",
-        "width": 1,
-        "gap": 6,
-        "children": [
-         {
-          "type": "progress",
-          "style": "bar",
-          "seek": true,
-          "thickness": 7,
-          "color": "#E6FFFFFF",
-          "track": "#38FFFFFF",
-          "width": 1
-         },
-         {
-          "type": "row",
-          "width": 1,
-          "align": "center",
-          "children": [
-           {
-            "type": "time",
-            "text": "{time}",
-            "textSize": 12,
-            "font": "fonts/Inter-Medium.ttf",
-            "color": "#99FFFFFF",
-            "align": "start",
-            "weight": 1
-           },
-           {
-            "type": "row",
-            "gap": 5,
-            "align": "center",
-            "action": "sheet:audio",
-            "when": "quality",
-            "children": [
-             {
-              "type": "vector",
-              "path": "M12 3a9 9 0 0 0-9 9v7c0 1.1.9 2 2 2h4v-8H5v-1c0-3.87 3.13-7 7-7s7 3.13 7 7v1h-4v8h4c1.1 0 2-.9 2-2v-7a9 9 0 0 0-9-9z",
-              "viewBox": "0 0 24 24",
-              "color": "#B3FFFFFF",
-              "width": 0.036
-             },
-             {
-              "type": "text",
-              "text": "{quality}",
-              "textSize": 12,
-              "font": "fonts/Inter-Medium.ttf",
-              "color": "#B3FFFFFF"
-             }
-            ]
-           },
-           {
-            "type": "time",
-            "text": "{duration}",
-            "textSize": 12,
-            "font": "fonts/Inter-Medium.ttf",
-            "color": "#99FFFFFF",
-            "align": "end",
-            "weight": 1
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "spacer",
-        "weight": 0.3
-       },
-       {
-        "type": "row",
-        "width": 0.92,
-        "arrange": "evenly",
-        "align": "center",
-        "children": [
-         {
-          "type": "stack",
-          "padding": 10,
-          "action": "previous",
-          "children": [
-           {
-            "type": "vector",
-            "path": "M11 18V6l-8.5 6 8.5 6zm.5-6l8.5 6V6l-8.5 6z",
-            "viewBox": "0 0 24 24",
-            "color": "#FFFFFF",
-            "width": 0.115
-           }
-          ]
-         },
-         {
-          "type": "stack",
-          "padding": 10,
-          "action": "play",
-          "when": "paused",
-          "on": {
-           "play": "tapPop",
-           "pause": "tapPop"
-          },
-          "children": [
-           {
-            "type": "vector",
-            "path": "M8 5.14v14l11-7-11-7z",
-            "viewBox": "0 0 24 24",
-            "color": "#FFFFFF",
-            "width": 0.145
-           }
-          ]
-         },
-         {
-          "type": "stack",
-          "padding": 10,
-          "action": "play",
-          "when": "playing",
-          "on": {
-           "play": "tapPop",
-           "pause": "tapPop"
-          },
-          "children": [
-           {
-            "type": "vector",
-            "path": "M6 4h4v16H6V4zm8 0h4v16h-4V4z",
-            "viewBox": "0 0 24 24",
-            "color": "#FFFFFF",
-            "width": 0.145
-           }
-          ]
-         },
-         {
-          "type": "stack",
-          "padding": 10,
-          "action": "next",
-          "children": [
-           {
-            "type": "vector",
-            "path": "M4 18l8.5-6L4 6v12zm9-12v12l8.5-6L13 6z",
-            "viewBox": "0 0 24 24",
-            "color": "#FFFFFF",
-            "width": 0.115
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "spacer",
-        "weight": 0.25
-       },
-       {
-        "type": "volume",
-        "thickness": 6,
-        "color": "#E6FFFFFF",
-        "track": "#38FFFFFF",
-        "width": 1,
-        "when": "$volslider"
-       },
-       {
-        "type": "row",
-        "width": 0.96,
-        "arrange": "evenly",
-        "align": "center",
-        "children": [
-         {
-          "type": "stack",
-          "padding": 10,
-          "action": "lyrics",
-          "children": [
-           {
-            "type": "vector",
-            "path": "M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12zM8 10h2v2H8v-2zm6 0h2v2h-2v-2z",
-            "viewBox": "0 0 24 24",
-            "color": "#D9FFFFFF",
-            "width": 0.064
-           }
-          ]
-         },
-         {
-          "type": "stack",
-          "color": "#26FFFFFF",
-          "borderWidth": 0.9,
-          "borderColor": "#45FFFFFF",
-          "corner": 24,
-          "padding": 5,
-          "children": [
-           {
-            "type": "row",
-            "gap": 16,
-            "align": "center",
-            "padding": 4,
-            "children": [
-             {
-              "type": "stack",
-              "padding": 5,
-              "action": "output",
-              "children": [
-               {
-                "type": "vector",
-                "path": "M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0-4a6 6 0 0 0-6 6c0 1.66.68 3.16 1.76 4.24l1.42-1.42A3.99 3.99 0 0 1 8 12a4 4 0 0 1 8 0c0 1.1-.45 2.1-1.18 2.82l1.42 1.42A5.98 5.98 0 0 0 18 12a6 6 0 0 0-6-6zm0-4C6.48 2 2 6.48 2 12c0 2.76 1.12 5.26 2.93 7.07l1.41-1.41A7.96 7.96 0 0 1 4 12c0-4.42 3.58-8 8-8s8 3.58 8 8c0 2.21-.9 4.21-2.34 5.66l1.41 1.41A9.97 9.97 0 0 0 22 12c0-5.52-4.48-10-10-10zm-3 18h6l-3-3-3 3z",
-                "viewBox": "0 0 24 24",
-                "color": "#FFFFFF",
-                "width": 0.058
-               }
-              ]
-             },
-             {
-              "type": "box",
-              "width": 0.003,
-              "height": 0.026,
-              "color": "#40FFFFFF"
-             },
-             {
-              "type": "stack",
-              "padding": 5,
-              "action": "jam",
-              "children": [
-               {
-                "type": "vector",
-                "path": "M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z",
-                "viewBox": "0 0 24 24",
-                "color": "#FFFFFF",
-                "width": 0.058
-               }
-              ]
-             }
-            ]
-           }
-          ]
-         },
-         {
-          "type": "stack",
-          "padding": 10,
-          "action": "queue",
-          "children": [
-           {
-            "type": "vector",
-            "path": "M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z",
-            "viewBox": "0 0 24 24",
-            "color": "#D9FFFFFF",
-            "width": 0.064
-           }
-          ]
-         }
-        ]
-       },
-       {
-        "type": "stack",
-        "padding": 2,
-        "action": "output",
-        "children": [
-         {
-          "type": "text",
-          "text": "{$devicename}",
-          "textSize": 13,
-          "font": "fonts/Inter-Medium.ttf",
-          "color": "#80FFFFFF"
-         }
-        ]
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "type": "column",
-      "x": 0.5,
-      "y": 0.5,
-      "width": 0.88,
-      "height": 0.92,
-      "gap": 12,
-      "align": "center",
-      "children": [
-       {
-        "type": "lyrics",
-        "width": 1,
-        "weight": 1,
-        "height": 1
-       }
-      ]
-     }
-    ],
-    [
-     {
-      "type": "column",
-      "x": 0.5,
-      "y": 0.5,
-      "width": 0.88,
-      "height": 0.92,
-      "gap": 12,
-      "align": "center",
-      "children": [
-       {
-        "type": "queue",
-        "width": 1,
-        "weight": 1,
-        "height": 1
-       }
-      ]
-     }
-    ]
-   ]
-  }
- ],
  "sheets": [
   {
    "id": "audio",
@@ -2268,226 +1521,234 @@
    "height": "fit",
    "elements": [
     {
-     "type": "column",
+     "type": "stack",
      "width": 1,
+     "color": "#E614161D",
+     "corner": 24,
      "padding": 14,
-     "gap": 14,
      "children": [
       {
-       "type": "text",
-       "text": "Audio Quality",
-       "textSize": 20,
-       "font": "fonts/Inter-Bold.ttf",
-       "color": "#FFFFFF",
-       "align": "start",
-       "width": 0.92
-      },
-      {
-       "type": "stack",
-       "width": 0.92,
-       "color": "#1AFFFFFF",
-       "borderWidth": 0.8,
-       "borderColor": "#2EFFFFFF",
-       "corner": 16,
-       "padding": 14,
+       "type": "column",
+       "width": 1,
+       "gap": 14,
        "children": [
         {
-         "type": "column",
-         "width": 1,
-         "gap": 6,
+         "type": "text",
+         "text": "Audio Quality",
+         "textSize": 20,
+         "font": "fonts/Inter-Bold.ttf",
+         "color": "#FFFFFF",
          "align": "start",
+         "width": 0.94
+        },
+        {
+         "type": "stack",
+         "width": 0.94,
+         "color": "#1AFFFFFF",
+         "borderWidth": 0.8,
+         "borderColor": "#33FFFFFF",
+         "corner": 16,
+         "padding": 14,
          "children": [
           {
-           "type": "text",
-           "text": "{codec}",
-           "textSize": 16,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF",
+           "type": "column",
+           "width": 1,
+           "gap": 6,
            "align": "start",
-           "width": 1
+           "children": [
+            {
+             "type": "text",
+             "text": "{codec}",
+             "textSize": 16,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF",
+             "align": "start",
+             "width": 1
+            },
+            {
+             "type": "text",
+             "text": "{samplerate} kHz · {bitdepth}-bit · {bitrate} kbps",
+             "textSize": 13,
+             "font": "fonts/Inter-Medium.ttf",
+             "color": "#99FFFFFF",
+             "align": "start",
+             "width": 1,
+             "when": "lossless"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "volume",
+         "thickness": 8,
+         "color": "#FFFFFF",
+         "track": "#33FFFFFF",
+         "width": 0.94
+        },
+        {
+         "type": "row",
+         "width": 0.94,
+         "gap": 8,
+         "children": [
+          {
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "back_10",
+           "children": [
+            {
+             "type": "text",
+             "text": "-10s",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
           },
           {
-           "type": "text",
-           "text": "{samplerate} kHz · {bitdepth}-bit · {bitrate} kbps",
-           "textSize": 13,
-           "font": "fonts/Inter-Medium.ttf",
-           "color": "#99FFFFFF",
-           "align": "start",
-           "width": 1,
-           "when": "lossless"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "type": "volume",
-       "thickness": 8,
-       "color": "#FFFFFF",
-       "track": "#33FFFFFF",
-       "width": 0.92
-      },
-      {
-       "type": "row",
-       "width": 0.92,
-       "gap": 8,
-       "children": [
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "back_10",
-         "children": [
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "forward_10",
+           "children": [
+            {
+             "type": "text",
+             "text": "+10s",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
           {
-           "type": "text",
-           "text": "-10s",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "forward_10",
-         "children": [
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "speed",
+           "children": [
+            {
+             "type": "text",
+             "text": "{speed}x",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
           {
-           "type": "text",
-           "text": "+10s",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "sleep_timer",
+           "children": [
+            {
+             "type": "text",
+             "text": "Timer",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
           }
          ]
         },
         {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "speed",
+         "type": "row",
+         "width": 0.94,
+         "gap": 8,
          "children": [
           {
-           "type": "text",
-           "text": "{speed}x",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "sleep_timer",
-         "children": [
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "equalizer",
+           "children": [
+            {
+             "type": "text",
+             "text": "EQ",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
           {
-           "type": "text",
-           "text": "Timer",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "type": "row",
-       "width": 0.92,
-       "gap": 8,
-       "children": [
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "equalizer",
-         "children": [
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "auto_eq",
+           "children": [
+            {
+             "type": "text",
+             "text": "AutoEQ",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
           {
-           "type": "text",
-           "text": "EQ",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "auto_eq",
-         "children": [
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "output",
+           "children": [
+            {
+             "type": "text",
+             "text": "Output",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
           {
-           "type": "text",
-           "text": "AutoEQ",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "output",
-         "children": [
-          {
-           "type": "text",
-           "text": "Output",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "jam",
-         "children": [
-          {
-           "type": "text",
-           "text": "Jam",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "jam",
+           "children": [
+            {
+             "type": "text",
+             "text": "Jam",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
           }
          ]
         }
@@ -2504,288 +1765,296 @@
    "height": "fit",
    "elements": [
     {
-     "type": "column",
+     "type": "stack",
      "width": 1,
+     "color": "#E614161D",
+     "corner": 24,
      "padding": 14,
-     "gap": 12,
      "children": [
       {
        "type": "column",
-       "width": 0.92,
-       "gap": 3,
-       "align": "start",
-       "children": [
-        {
-         "type": "text",
-         "text": "{title}",
-         "textSize": 20,
-         "font": "fonts/Inter-Bold.ttf",
-         "color": "#FFFFFF",
-         "align": "start",
-         "width": 1
-        },
-        {
-         "type": "text",
-         "text": "{artist}",
-         "textSize": 16,
-         "font": "fonts/Inter-Medium.ttf",
-         "color": "#B3FFFFFF",
-         "align": "start",
-         "width": 1
-        }
-       ]
-      },
-      {
-       "type": "stack",
-       "width": 0.92,
-       "color": "#1AFFFFFF",
-       "borderWidth": 0.8,
-       "borderColor": "#2EFFFFFF",
-       "corner": 16,
-       "padding": 14,
+       "width": 1,
+       "gap": 12,
        "children": [
         {
          "type": "column",
-         "width": 1,
+         "width": 0.94,
+         "gap": 3,
+         "align": "start",
+         "children": [
+          {
+           "type": "text",
+           "text": "{title}",
+           "textSize": 20,
+           "font": "fonts/Inter-Bold.ttf",
+           "color": "#FFFFFF",
+           "align": "start",
+           "width": 1
+          },
+          {
+           "type": "text",
+           "text": "{artist}",
+           "textSize": 16,
+           "font": "fonts/Inter-Medium.ttf",
+           "color": "#B3FFFFFF",
+           "align": "start",
+           "width": 1
+          }
+         ]
+        },
+        {
+         "type": "stack",
+         "width": 0.94,
+         "color": "#1AFFFFFF",
+         "borderWidth": 0.8,
+         "borderColor": "#33FFFFFF",
+         "corner": 16,
+         "padding": 14,
+         "children": [
+          {
+           "type": "column",
+           "width": 1,
+           "gap": 8,
+           "children": [
+            {
+             "type": "row",
+             "width": 1,
+             "children": [
+              {
+               "type": "text",
+               "text": "Album",
+               "textSize": 13,
+               "font": "fonts/Inter-Medium.ttf",
+               "color": "#8CFFFFFF",
+               "align": "start",
+               "width": 0.28
+              },
+              {
+               "type": "text",
+               "text": "{album}",
+               "textSize": 14,
+               "font": "fonts/Inter-Bold.ttf",
+               "color": "#FFFFFF",
+               "align": "start",
+               "weight": 1
+              }
+             ]
+            },
+            {
+             "type": "row",
+             "width": 1,
+             "children": [
+              {
+               "type": "text",
+               "text": "Length",
+               "textSize": 13,
+               "font": "fonts/Inter-Medium.ttf",
+               "color": "#8CFFFFFF",
+               "align": "start",
+               "width": 0.28
+              },
+              {
+               "type": "text",
+               "text": "{duration} · {percent}% played",
+               "textSize": 14,
+               "font": "fonts/Inter-Medium.ttf",
+               "color": "#FFFFFF",
+               "align": "start",
+               "weight": 1
+              }
+             ]
+            },
+            {
+             "type": "row",
+             "width": 1,
+             "children": [
+              {
+               "type": "text",
+               "text": "Queue",
+               "textSize": 13,
+               "font": "fonts/Inter-Medium.ttf",
+               "color": "#8CFFFFFF",
+               "align": "start",
+               "width": 0.28
+              },
+              {
+               "type": "text",
+               "text": "Track {index} of {count}",
+               "textSize": 14,
+               "font": "fonts/Inter-Medium.ttf",
+               "color": "#FFFFFF",
+               "align": "start",
+               "weight": 1
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "row",
+         "width": 0.94,
          "gap": 8,
          "children": [
           {
-           "type": "row",
-           "width": 1,
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "artist",
+           "children": [
+            {
+             "type": "text",
+             "text": "Artist",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
+          {
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "album",
            "children": [
             {
              "type": "text",
              "text": "Album",
              "textSize": 13,
-             "font": "fonts/Inter-Medium.ttf",
-             "color": "#8CFFFFFF",
-             "align": "start",
-             "width": 0.28
-            },
-            {
-             "type": "text",
-             "text": "{album}",
-             "textSize": 14,
              "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF",
-             "align": "start",
-             "weight": 1
+             "color": "#FFFFFF"
             }
            ]
           },
           {
-           "type": "row",
-           "width": 1,
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "radio",
            "children": [
             {
              "type": "text",
-             "text": "Length",
+             "text": "Station",
              "textSize": 13,
-             "font": "fonts/Inter-Medium.ttf",
-             "color": "#8CFFFFFF",
-             "align": "start",
-             "width": 0.28
-            },
-            {
-             "type": "text",
-             "text": "{duration} · {percent}% played",
-             "textSize": 14,
-             "font": "fonts/Inter-Medium.ttf",
-             "color": "#FFFFFF",
-             "align": "start",
-             "weight": 1
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
             }
            ]
           },
           {
-           "type": "row",
-           "width": 1,
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "video",
            "children": [
             {
              "type": "text",
-             "text": "Queue",
+             "text": "Video",
              "textSize": 13,
-             "font": "fonts/Inter-Medium.ttf",
-             "color": "#8CFFFFFF",
-             "align": "start",
-             "width": 0.28
-            },
-            {
-             "type": "text",
-             "text": "Track {index} of {count}",
-             "textSize": 14,
-             "font": "fonts/Inter-Medium.ttf",
-             "color": "#FFFFFF",
-             "align": "start",
-             "weight": 1
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
             }
            ]
           }
          ]
-        }
-       ]
-      },
-      {
-       "type": "row",
-       "width": 0.92,
-       "gap": 8,
-       "children": [
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "artist",
-         "children": [
-          {
-           "type": "text",
-           "text": "Artist",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
         },
         {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "album",
+         "type": "row",
+         "width": 0.94,
+         "gap": 8,
          "children": [
           {
-           "type": "text",
-           "text": "Album",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "radio",
-         "children": [
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "add_to_playlist",
+           "children": [
+            {
+             "type": "text",
+             "text": "Playlist",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
           {
-           "type": "text",
-           "text": "Station",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "video",
-         "children": [
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "download",
+           "children": [
+            {
+             "type": "text",
+             "text": "Save",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
           {
-           "type": "text",
-           "text": "Video",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "type": "row",
-       "width": 0.92,
-       "gap": 8,
-       "children": [
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "add_to_playlist",
-         "children": [
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "share",
+           "children": [
+            {
+             "type": "text",
+             "text": "Share",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
+          },
           {
-           "type": "text",
-           "text": "Playlist",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "download",
-         "children": [
-          {
-           "type": "text",
-           "text": "Save",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "share",
-         "children": [
-          {
-           "type": "text",
-           "text": "Share",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
-          }
-         ]
-        },
-        {
-         "type": "stack",
-         "weight": 1,
-         "color": "#1AFFFFFF",
-         "borderWidth": 0.8,
-         "borderColor": "#2EFFFFFF",
-         "corner": 14,
-         "padding": 10,
-         "action": "details",
-         "children": [
-          {
-           "type": "text",
-           "text": "Details",
-           "textSize": 13,
-           "font": "fonts/Inter-Bold.ttf",
-           "color": "#FFFFFF"
+           "type": "stack",
+           "weight": 1,
+           "color": "#1AFFFFFF",
+           "borderWidth": 0.8,
+           "borderColor": "#33FFFFFF",
+           "corner": 14,
+           "padding": 10,
+           "action": "details",
+           "children": [
+            {
+             "type": "text",
+             "text": "Details",
+             "textSize": 13,
+             "font": "fonts/Inter-Bold.ttf",
+             "color": "#FFFFFF"
+            }
+           ]
           }
          ]
         }
@@ -2797,33 +2066,33 @@
   }
  ],
  "miniPlayer": {
-  "background": "#D4141820",
+  "background": "#B812151C",
   "foreground": "#FFFFFF",
-  "height": 58,
-  "margin": 12,
-  "corner": 29,
-  "borderWidth": 1.2,
-  "borderColor": "#4DFFFFFF",
+  "height": 56,
+  "margin": 14,
+  "corner": 28,
+  "borderWidth": 1.25,
+  "borderColor": "#59FFFFFF",
   "artworkShape": "square",
   "previous": false,
   "progress": false
  },
  "navBar": {
-  "background": "#D4141820",
-  "borderWidth": 1.2,
-  "borderColor": "#4DFFFFFF",
-  "corner": 34,
-  "margin": 12,
-  "height": 68,
+  "background": "#B812151C",
+  "borderWidth": 1.25,
+  "borderColor": "#59FFFFFF",
+  "corner": 33,
+  "margin": 14,
+  "height": 66,
   "labels": "always",
   "iconSize": 24,
-  "ink": "#B3FFFFFF",
+  "ink": "#B8FFFFFF",
   "active": "#FA2D48",
   "indicator": "pill",
-  "indicatorColor": "#30FFFFFF",
+  "indicatorColor": "#33FFFFFF",
   "animations": {
    "press": {
-    "seconds": 0.22,
+    "seconds": 0.2,
     "easing": "ease-out",
     "keyframes": [
      {
@@ -2831,7 +2100,7 @@
      },
      {
       "at": 0.4,
-      "scale": 0.9
+      "scale": 0.88
      },
      {
       "scale": 1
@@ -2839,17 +2108,17 @@
     ]
    },
    "select": {
-    "seconds": 0.38,
+    "seconds": 0.36,
     "easing": "back-out",
     "keyframes": [
      {
-      "scale": 0.92,
+      "scale": 0.9,
       "y": 2
      },
      {
       "at": 0.45,
-      "scale": 1.1,
-      "y": -2
+      "scale": 1.12,
+      "y": -2.5
      },
      {
       "scale": 1,
@@ -2865,7 +2134,7 @@
   "accent": "#FA2D48",
   "corner": 28,
   "borderWidth": 1,
-  "borderColor": "#38FFFFFF",
+  "borderColor": "#40FFFFFF",
   "dim": 0.55,
   "handleColor": "#5C5C60"
  },
@@ -2875,7 +2144,7 @@
   "accent": "#FA2D48",
   "corner": 18,
   "borderWidth": 1,
-  "borderColor": "#3DFFFFFF"
+  "borderColor": "#45FFFFFF"
  },
  "dialog": {
   "surface": "#EB1E222A",
@@ -2883,20 +2152,15 @@
   "accent": "#FA2D48",
   "corner": 22,
   "borderWidth": 1,
-  "borderColor": "#3DFFFFFF"
+  "borderColor": "#45FFFFFF"
  },
  "pages": [
   {
    "id": "home",
    "replace": "home",
    "title": "LastWave",
-   "header": false,
+   "header": true,
    "blocks": [
-    {
-     "type": "heading",
-     "text": "LastWave",
-     "size": 36
-    },
     {
      "type": "songs",
      "text": "Top Picks for You",
@@ -2938,14 +2202,9 @@
    "id": "library",
    "replace": "library",
    "title": "Library",
-   "header": false,
+   "header": true,
    "when": "$libmode=ios26",
    "blocks": [
-    {
-     "type": "heading",
-     "text": "Library",
-     "size": 36
-    },
     {
      "type": "playlists",
      "text": "Pinned",
@@ -3001,12 +2260,8 @@
    "blocks": [
     {
      "type": "header",
-     "height": 300,
-     "corner": 18
-    },
-    {
-     "type": "divider",
-     "height": 1
+     "height": 310,
+     "corner": 16
     },
     {
      "type": "songs",
@@ -3032,12 +2287,8 @@
    "blocks": [
     {
      "type": "header",
-     "height": 300,
-     "corner": 18
-    },
-    {
-     "type": "divider",
-     "height": 1
+     "height": 310,
+     "corner": 16
     },
     {
      "type": "songs",
@@ -3132,12 +2383,12 @@
        "pureBlack": false
       },
       "miniPlayer": {
-       "background": "#D9F5F5F7",
+       "background": "#D4F5F5F7",
        "foreground": "#000000",
        "borderColor": "#B3FFFFFF"
       },
       "navBar": {
-       "background": "#D9F5F5F7",
+       "background": "#D4F5F5F7",
        "borderColor": "#B3FFFFFF",
        "ink": "#6E6E73",
        "indicatorColor": "#1F000000"
@@ -3227,13 +2478,13 @@
    "id": "liquidglass",
    "type": "choice",
    "name": "Liquid Glass Style",
-   "description": "Choose between iOS 26 frosted pills or LastWave's native GPU blur",
+   "description": "Tune the floating navigation pill or use LastWave's native GPU blur",
    "group": "Liquid Glass",
    "default": "frosted",
    "choices": [
     {
      "id": "frosted",
-     "name": "iOS 26 Frosted Pill (Default)"
+     "name": "iOS 26 Liquid Glass Pill (Default)"
     },
     {
      "id": "native",
@@ -3262,14 +2513,14 @@
        "menuBlur": true
       },
       "miniPlayer": {
-       "background": "#8C141820",
-       "borderWidth": 1.3,
-       "borderColor": "#59FFFFFF"
+       "background": "#80141820",
+       "borderWidth": 1.35,
+       "borderColor": "#66FFFFFF"
       },
       "navBar": {
-       "background": "#8C141820",
-       "borderWidth": 1.3,
-       "borderColor": "#59FFFFFF"
+       "background": "#80141820",
+       "borderWidth": 1.35,
+       "borderColor": "#66FFFFFF"
       }
      }
     },
@@ -3285,14 +2536,14 @@
        "menuBlur": true
       },
       "miniPlayer": {
-       "background": "#EB101218",
-       "borderWidth": 1.1,
-       "borderColor": "#40FFFFFF"
+       "background": "#E0101218",
+       "borderWidth": 1.15,
+       "borderColor": "#45FFFFFF"
       },
       "navBar": {
-       "background": "#EB101218",
-       "borderWidth": 1.1,
-       "borderColor": "#40FFFFFF"
+       "background": "#E0101218",
+       "borderWidth": 1.15,
+       "borderColor": "#45FFFFFF"
       }
      }
     }
@@ -3302,23 +2553,23 @@
    "id": "meshvib",
    "type": "slider",
    "name": "Mesh Colour Vibrancy",
-   "description": "Boosts album cover colours in the Liquid Mesh backdrop (Android 13+)",
+   "description": "Controls how rich and colourful the Apple Music mesh backdrop glows",
    "group": "Liquid Glass",
    "min": 1.0,
-   "max": 2.2,
+   "max": 2.4,
    "step": 0.1,
-   "default": 1.5
+   "default": 1.6
   },
   {
    "id": "meshdim",
    "type": "slider",
    "name": "Backdrop Readability Dim",
-   "description": "Darkens the lower half of the mesh so white controls pop cleanly",
+   "description": "Softly darkens the lower half of the mesh behind controls",
    "group": "Liquid Glass",
    "min": 0.0,
    "max": 0.7,
    "step": 0.05,
-   "default": 0.35
+   "default": 0.32
   },
   {
    "id": "covertint",
@@ -3371,8 +2622,8 @@
   {
    "id": "eqbars",
    "type": "switch",
-   "name": "Live Audio Bars in Quality Pill",
-   "description": "Animated bass, mid, and treble equalizer bars next to the Lossless badge",
+   "name": "Live Audio Bars in Quality Badge",
+   "description": "Animated bass, mid, and treble bars beside the headphone quality readout",
    "group": "Now Playing",
    "default": true
   },
@@ -3380,7 +2631,7 @@
    "id": "pulse",
    "type": "slider",
    "name": "Artwork Beat Pulse",
-   "description": "Make the album cover subtly breathe with the beat (0 = pure Apple Music)",
+   "description": "Subtle beat breathing on the album cover (0 = pure Apple Music)",
    "group": "Now Playing",
    "min": 0,
    "max": 0.4,
@@ -3388,18 +2639,10 @@
    "default": 0
   },
   {
-   "id": "volslider",
-   "type": "switch",
-   "name": "iOS Volume Slider",
-   "description": "Show the volume slider on the Now Playing screen",
-   "group": "Now Playing",
-   "default": true
-  },
-  {
    "id": "devicename",
    "type": "text",
    "name": "Bottom Device Label",
-   "description": "Shown below the AirPlay pill on the iOS 26 + Live Lyrics player",
+   "description": "Text displayed below the AirPlay/Jam pill",
    "group": "Now Playing",
    "default": "This Phone"
   },
@@ -3418,6 +2661,29 @@
     {
      "id": "native",
      "name": "LastWave Native Default (Long-press & Pin)"
+    }
+   ]
+  },
+  {
+   "id": "uifont",
+   "type": "choice",
+   "name": "UI Font Weight",
+   "description": "Bold keeps sticky LastWave and Library headers bold; Medium softens body text",
+   "group": "Text",
+   "default": "bold",
+   "choices": [
+    {
+     "id": "bold",
+     "name": "Bold (iOS Bold Headers)"
+    },
+    {
+     "id": "medium",
+     "name": "Medium (Lighter Body Text)",
+     "patch": {
+      "theme": {
+       "font": "fonts/Inter-Medium.ttf"
+      }
+     }
     }
    ]
   },
