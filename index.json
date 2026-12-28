@@ -6,9 +6,9 @@
     "version": "3.1",
     "description": "Full iOS 26.4 Apple Music Liquid Glass rebuild with a custom Liquid Mesh GPU backdrop shader, spring artwork physics, live audio-reactive bars, word-by-word fluid lyrics, interactive Lossless & Track Info glass sheets, 3 player styles, and cover-tinted pages.",
     "preview": "https://raw.githubusercontent.com/Clash-Projects/LastWaveNative-Plugins/main/skins/cupertino-music/preview.png",
-    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-3.1-f6c74b5322ab.lwp",
-    "sha256": "f6c74b5322ab5c1bdbe7a9add6ceb561e0d56cf4f39cb57735ed5af0f1bc267b",
-    "size": 3342341,
+    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-3.1-ff42ea1c50fb.lwp",
+    "sha256": "ff42ea1c50fb2b72604d92b219800baf9ded8fc73741b92b46b1cbaea5a8ba2d",
+    "size": 3342529,
     "format": 1,
     "code": false,
     "versions": [
