@@ -3,15 +3,22 @@
     "id": "cupertino-music",
     "name": "Cupertino Music",
     "author": "testdevice673",
-    "version": "4.0",
-    "description": "Flagship iOS 26.4 Apple Music Liquid Glass skin with pure 6-zone Liquid Mesh GPU backdrop, spring artwork physics, bold Apple transport controls, live inline lyrics, full fluid lyrics & queue views, sticky bold headers, and floating Liquid Glass pill bars.",
+    "version": "4.1",
+    "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, 6-zone Liquid Mesh player backdrop, locked zero-overlap player with shining Lossless pill, sticky bold LastWave & Library headers, and cover-tinted playlists.",
     "preview": "https://raw.githubusercontent.com/Clash-Projects/LastWaveNative-Plugins/main/skins/cupertino-music/preview.png",
-    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-4.0-6de904258efb.lwp",
-    "sha256": "6de904258efb247c879050d1abdbdbebe9392185573154ac96c2a2758f537c89",
-    "size": 3340800,
+    "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-4.1-0255f213cefa.lwp",
+    "sha256": "0255f213cefa40dfafdb15453b3e9c58dda851e1f1d697bca84cb3ef821b5ca2",
+    "size": 3340415,
     "format": 1,
     "code": false,
     "versions": [
+      {
+        "version": "4.0",
+        "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-4.0-6de904258efb.lwp",
+        "sha256": "6de904258efb247c879050d1abdbdbebe9392185573154ac96c2a2758f537c89",
+        "size": 3340800,
+        "format": 1
+      },
       {
         "version": "3.1",
         "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-3.1-ff42ea1c50fb.lwp",
@@ -38,13 +45,6 @@
         "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.3-94c4e43cfaea.lwp",
         "sha256": "94c4e43cfaeaec661b4c70c06d2acd4546a92c46efe34b5ec66213c1741938cf",
         "size": 3334741,
-        "format": 1
-      },
-      {
-        "version": "1.2",
-        "download": "https://github.com/Clash-Projects/LastWaveNative-Plugins/releases/download/lwp/cupertino-music-1.2-6d2cfdbc9fc7.lwp",
-        "sha256": "6d2cfdbc9fc773e1927dfaffb574e7ee0c5f953152942180119fc923a3afbc3b",
-        "size": 3334171,
         "format": 1
       }
     ]
