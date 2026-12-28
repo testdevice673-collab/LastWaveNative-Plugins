@@ -3,8 +3,8 @@
  "id": "cupertino-music",
  "name": "Cupertino Music",
  "author": "testdevice673",
- "version": "4.3",
- "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, 6-zone Liquid Mesh player backdrop, locked zero-overlap player with shining quality pill and native Signal path, iOS 26 Library layout, and cover-tinted playlists & albums.",
+ "version": "4.4",
+ "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, 6-zone Liquid Mesh player backdrop, shining quality pill with native Signal path, full-width tappable inline lyrics, dynamic liked star states, and a clean iOS 26 Library layout.",
  "preview": "preview.png",
  "theme": {
   "colors": {
@@ -322,6 +322,25 @@
          "type": "stack",
          "padding": 6,
          "action": "like",
+         "when": "!liked",
+         "on": {
+          "like": "starPop"
+         },
+         "children": [
+          {
+           "type": "vector",
+           "path": "M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z",
+           "viewBox": "0 0 24 24",
+           "color": "#B3FFFFFF",
+           "width": 0.06
+          }
+         ]
+        },
+        {
+         "type": "stack",
+         "padding": 6,
+         "action": "like",
+         "when": "liked",
          "on": {
           "like": "starPop"
          },
@@ -352,118 +371,132 @@
        ]
       },
       {
-       "type": "stack",
-       "width": 1,
-       "height": 0.044,
-       "align": "center",
-       "children": [
-        {
-         "type": "row",
-         "width": 1,
-         "gap": 6,
-         "align": "center",
-         "action": "lyrics",
-         "when": "singing",
-         "children": [
-          {
-           "type": "lyrics",
-           "width": 0.78,
-           "height": 0.04,
-           "lyrics": {
-            "style": "custom",
-            "font": "fonts/Inter-Medium.ttf",
-            "weight": 500,
-            "textSize": 16,
-            "align": "start",
-            "anchor": 0.5,
-            "gap": 0,
-            "lines": 1,
-            "past": {
-             "color": "#99FFFFFF",
-             "opacity": 0.6,
-             "scale": 0.96
-            },
-            "current": {
-             "color": "#FFFFFF"
-            },
-            "next": {
-             "color": "#99FFFFFF",
-             "opacity": 0.6,
-             "scale": 0.96
-            },
-            "unsung": "#99FFFFFF",
-            "transition": 150,
-            "bounce": 0,
-            "fade": 0
-           }
-          },
-          {
-           "type": "vector",
-           "path": "M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z",
-           "viewBox": "0 0 24 24",
-           "color": "#B3FFFFFF",
-           "width": 0.04
-          }
-         ]
-        }
-       ]
-      },
-      {
        "type": "column",
        "width": 1,
-       "gap": 7,
+       "gap": 0,
        "children": [
         {
-         "type": "progress",
-         "style": "bar",
-         "seek": true,
-         "thickness": 7,
-         "color": "#F2FFFFFF",
-         "track": "#38FFFFFF",
-         "width": 1
-        },
-        {
-         "type": "row",
+         "type": "stack",
          "width": 1,
+         "height": 0.034,
          "align": "center",
          "children": [
           {
-           "type": "time",
-           "text": "{time}",
-           "textSize": 12,
-           "font": "fonts/Inter-Medium.ttf",
-           "color": "#A6FFFFFF",
-           "align": "start",
-           "weight": 1
-          },
-          {
-           "type": "stack",
-           "color": "#33FFFFFF",
-           "borderWidth": 1.2,
-           "borderColor": "#A6FFFFFF",
-           "corner": 20,
-           "padding": 6,
-           "action": "quality",
-           "when": "quality",
-           "animate": "pillShine",
+           "type": "row",
+           "width": 1,
+           "gap": 6,
+           "align": "center",
+           "when": "singing",
            "children": [
             {
-             "type": "text",
-             "text": "✦  {quality}",
-             "textSize": 11,
-             "font": "fonts/Inter-Bold.ttf",
-             "color": "#FFFFFF"
+             "type": "lyrics",
+             "width": 0.78,
+             "height": 0.032,
+             "lyrics": {
+              "style": "custom",
+              "font": "fonts/Inter-Medium.ttf",
+              "weight": 500,
+              "textSize": 15,
+              "align": "start",
+              "anchor": 0.5,
+              "gap": 0,
+              "lines": 1,
+              "past": {
+               "color": "#99FFFFFF",
+               "opacity": 0.6,
+               "scale": 0.96
+              },
+              "current": {
+               "color": "#FFFFFF"
+              },
+              "next": {
+               "color": "#99FFFFFF",
+               "opacity": 0.6,
+               "scale": 0.96
+              },
+              "unsung": "#99FFFFFF",
+              "transition": 150,
+              "bounce": 0,
+              "fade": 0
+             }
+            },
+            {
+             "type": "vector",
+             "path": "M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z",
+             "viewBox": "0 0 24 24",
+             "color": "#B3FFFFFF",
+             "width": 0.04
             }
            ]
           },
           {
-           "type": "time",
-           "text": "{duration}",
-           "textSize": 12,
-           "font": "fonts/Inter-Medium.ttf",
-           "color": "#A6FFFFFF",
-           "align": "end",
-           "weight": 1
+           "type": "stack",
+           "width": 1,
+           "height": 0.034,
+           "color": "#00000000",
+           "action": "lyrics",
+           "when": "singing"
+          }
+         ]
+        },
+        {
+         "type": "column",
+         "width": 1,
+         "gap": 7,
+         "children": [
+          {
+           "type": "progress",
+           "style": "bar",
+           "seek": true,
+           "thickness": 7,
+           "color": "#F2FFFFFF",
+           "track": "#38FFFFFF",
+           "width": 1
+          },
+          {
+           "type": "row",
+           "width": 1,
+           "align": "center",
+           "children": [
+            {
+             "type": "time",
+             "text": "{time}",
+             "textSize": 12,
+             "font": "fonts/Inter-Medium.ttf",
+             "color": "#A6FFFFFF",
+             "align": "start",
+             "weight": 1
+            },
+            {
+             "type": "stack",
+             "color": "#33FFFFFF",
+             "borderWidth": 1.2,
+             "borderColor": "#A6FFFFFF",
+             "corner": 20,
+             "padding": 6,
+             "action": "quality",
+             "when": "quality",
+             "animate": "pillShine",
+             "children": [
+              {
+               "type": "text",
+               "text": "✦  {quality}",
+               "textSize": 11,
+               "font": "fonts/Inter-Bold.ttf",
+               "color": "#FFFFFF"
+              }
+             ]
+            },
+            {
+             "type": "time",
+             "text": "{duration}",
+             "textSize": 12,
+             "font": "fonts/Inter-Medium.ttf",
+             "color": "#A6FFFFFF",
+             "align": "end",
+             "weight": 1
+            }
+           ]
           }
          ]
         }
@@ -747,6 +780,25 @@
            "type": "stack",
            "padding": 6,
            "action": "like",
+           "when": "!liked",
+           "on": {
+            "like": "starPop"
+           },
+           "children": [
+            {
+             "type": "vector",
+             "path": "M22 9.24l-7.19-.62L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21 12 17.27 18.18 21l-1.63-7.03L22 9.24zM12 15.4l-3.76 2.27 1-4.28-3.32-2.88 4.38-.38L12 6.1l1.71 4.04 4.38.38-3.32 2.88 1 4.28L12 15.4z",
+             "viewBox": "0 0 24 24",
+             "color": "#B3FFFFFF",
+             "width": 0.032
+            }
+           ]
+          },
+          {
+           "type": "stack",
+           "padding": 6,
+           "action": "like",
+           "when": "liked",
            "on": {
             "like": "starPop"
            },
@@ -1771,15 +1823,6 @@
    "when": "$libmode=ios26",
    "blocks": [
     {
-     "type": "albums",
-     "source": "top",
-     "layout": "grid",
-     "columns": 3,
-     "gap": 12,
-     "corner": 12,
-     "limit": 6
-    },
-    {
      "type": "links",
      "links": [
       "liked",
@@ -2197,13 +2240,13 @@
    "id": "libmode",
    "type": "choice",
    "name": "Library Page Style",
-   "description": "iOS 26 layout shows Top Albums + Links + Playlists once; Native keeps built-in long-press menus",
+   "description": "iOS 26 starts cleanly with Links + Recently Added; Native keeps built-in long-press menus",
    "group": "Pages",
    "default": "ios26",
    "choices": [
     {
      "id": "ios26",
-     "name": "iOS 26 Library (No Duplicates)"
+     "name": "iOS 26 Library (Clean)"
     },
     {
      "id": "native",
