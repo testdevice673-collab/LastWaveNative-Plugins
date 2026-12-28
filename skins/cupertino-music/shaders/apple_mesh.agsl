@@ -1,0 +1,71 @@
+// Apple Music iOS 26 Liquid Mesh Backdrop: turns album art into vibrant multi-point colour clouds with glass sheen and readability scrim.
+uniform shader content;
+uniform float2 resolution;
+uniform float vibrancy;
+uniform float dim;
+
+float3 boostColor(float3 c, float sat) {
+    float l = dot(c, float3(0.299, 0.587, 0.114));
+    return clamp(mix(float3(l), c, sat), 0.0, 1.0);
+}
+
+half4 main(float2 p) {
+    if (p.x < 0.0 || p.y < 0.0 || p.x > resolution.x || p.y > resolution.y) return half4(0.0);
+
+    float2 uv = p / resolution;
+
+    // Gentle organic warp so cover edges melt into liquid clouds
+    float2 warp = float2(
+        sin(uv.y * 4.2 + 0.6) * 0.07 + cos(uv.x * 3.1) * 0.04,
+        cos(uv.x * 3.8 - 0.4) * 0.07 + sin(uv.y * 2.9) * 0.04
+    );
+    float2 wuv = clamp(uv + warp, float2(0.04), float2(0.96));
+    float2 maxCoord = resolution - float2(1.0);
+
+    // Soft 5-tap base sample
+    float2 off = resolution * 0.045;
+    float2 baseP = wuv * resolution;
+    float3 cCenter = (
+        float3(content.eval(clamp(baseP, float2(1.0), maxCoord)).rgb) +
+        float3(content.eval(clamp(baseP + float2(off.x, 0.0), float2(1.0), maxCoord)).rgb) +
+        float3(content.eval(clamp(baseP - float2(off.x, 0.0), float2(1.0), maxCoord)).rgb) +
+        float3(content.eval(clamp(baseP + float2(0.0, off.y), float2(1.0), maxCoord)).rgb) +
+        float3(content.eval(clamp(baseP - float2(0.0, off.y), float2(1.0), maxCoord)).rgb)
+    ) * 0.2;
+
+    // Sample 4 corner focal zones of the artwork for an Apple Music mesh gradient
+    float3 cTL = float3(content.eval(clamp(resolution * float2(0.22, 0.22), float2(1.0), maxCoord)).rgb);
+    float3 cTR = float3(content.eval(clamp(resolution * float2(0.78, 0.24), float2(1.0), maxCoord)).rgb);
+    float3 cBL = float3(content.eval(clamp(resolution * float2(0.24, 0.76), float2(1.0), maxCoord)).rgb);
+    float3 cBR = float3(content.eval(clamp(resolution * float2(0.76, 0.78), float2(1.0), maxCoord)).rgb);
+
+    float2 dTL = wuv - float2(0.18, 0.20);
+    float2 dTR = wuv - float2(0.82, 0.22);
+    float2 dBL = wuv - float2(0.20, 0.80);
+    float2 dBR = wuv - float2(0.80, 0.82);
+
+    float wTL = exp(-dot(dTL, dTL) * 3.2);
+    float wTR = exp(-dot(dTR, dTR) * 3.2);
+    float wBL = exp(-dot(dBL, dBL) * 3.0);
+    float wBR = exp(-dot(dBR, dBR) * 3.0);
+    float wSum = wTL + wTR + wBL + wBR + 0.001;
+
+    float3 mesh = (cTL * wTL + cTR * wTR + cBL * wBL + cBR * wBR) / wSum;
+    float3 col = mix(cCenter, mesh, 0.75);
+
+    // Apple Music vibrancy boost & highlight control
+    col = boostColor(col, vibrancy);
+    float luma = dot(col, float3(0.299, 0.587, 0.114));
+    col = mix(col, col * 0.62, smoothstep(0.55, 0.95, luma));
+
+    // Top-left Liquid Glass highlight and bottom scrim for crisp white lyrics
+    float sheen = smoothstep(0.9, 0.0, length(uv - float2(0.25, 0.12))) * 0.08;
+    float scrim = mix(1.0, 1.0 - dim, smoothstep(0.22, 0.98, uv.y));
+    col = clamp(col * scrim + float3(sheen), 0.0, 1.0);
+
+    // Micro-dither to prevent gradient banding
+    float noise = fract(sin(dot(p, float2(12.9898, 78.233))) * 43758.5453) - 0.5;
+    col = clamp(col + float3(noise * 0.008), 0.0, 1.0);
+
+    return half4(half3(col), 1.0);
+}
