@@ -3,8 +3,8 @@
  "id": "cupertino-music",
  "name": "Cupertino Music",
  "author": "testdevice673",
- "version": "4.4",
- "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, 6-zone Liquid Mesh player backdrop, shining quality pill with native Signal path, full-width tappable inline lyrics, dynamic liked star states, and a clean iOS 26 Library layout.",
+ "version": "4.5",
+ "description": "iOS 26.4 Apple Music Liquid Glass skin with native GPU Liquid Glass bars, circular smoked-glass mini-player option, 6-zone Liquid Mesh player backdrop, shining quality pill with native Signal path, full-width tappable inline lyrics, dynamic liked star states, and full-bleed artist pages.",
  "preview": "preview.png",
  "theme": {
   "colors": {
@@ -378,7 +378,7 @@
         {
          "type": "stack",
          "width": 1,
-         "height": 0.034,
+         "height": 0.058,
          "align": "center",
          "children": [
           {
@@ -391,12 +391,12 @@
             {
              "type": "lyrics",
              "width": 0.78,
-             "height": 0.032,
+             "height": 0.056,
              "lyrics": {
               "style": "custom",
               "font": "fonts/Inter-Medium.ttf",
               "weight": 500,
-              "textSize": 15,
+              "textSize": 14,
               "align": "start",
               "anchor": 0.5,
               "gap": 0,
@@ -432,7 +432,7 @@
           {
            "type": "stack",
            "width": 1,
-           "height": 0.034,
+           "height": 0.058,
            "color": "#00000000",
            "action": "lyrics",
            "when": "singing"
@@ -1780,13 +1780,13 @@
     },
     {
      "type": "songs",
-     "text": "Top Picks for You",
+     "text": "Top Picks",
      "source": "top",
      "layout": "row",
-     "height": 235,
+     "height": 265,
      "limit": 12,
      "gap": 14,
-     "corner": 18
+     "corner": 20
     },
     {
      "type": "songs",
@@ -1910,11 +1910,12 @@
    "replace": "artist",
    "title": "",
    "header": false,
+   "when": "$artistmode=custom",
    "blocks": [
     {
      "type": "artist",
-     "height": 320,
-     "corner": 0
+     "height": 340,
+     "corner": 24
     },
     {
      "type": "songs",
@@ -1970,38 +1971,6 @@
      "name": "Native GPU Liquid Glass (Real Blur — Default)"
     },
     {
-     "id": "frosted",
-     "name": "Custom iOS Pill Tint",
-     "patch": {
-      "miniPlayer": {
-       "background": "#B812151C",
-       "foreground": "#FFFFFF",
-       "height": 56,
-       "margin": 14,
-       "corner": 28,
-       "borderWidth": 1.25,
-       "borderColor": "#59FFFFFF",
-       "artworkShape": "square",
-       "previous": false,
-       "progress": false
-      },
-      "navBar": {
-       "background": "#B812151C",
-       "borderWidth": 1.25,
-       "borderColor": "#59FFFFFF",
-       "corner": 33,
-       "margin": 14,
-       "height": 66,
-       "labels": "always",
-       "iconSize": 24,
-       "ink": "#B8FFFFFF",
-       "active": "#FA2D48",
-       "indicator": "pill",
-       "indicatorColor": "#33FFFFFF"
-      }
-     }
-    },
-    {
      "id": "deep",
      "name": "Deep Smoked Glass Pill",
      "patch": {
@@ -2013,7 +1982,7 @@
        "corner": 28,
        "borderWidth": 1.15,
        "borderColor": "#45FFFFFF",
-       "artworkShape": "square",
+       "artworkShape": "circle",
        "previous": false,
        "progress": false
       },
@@ -2233,6 +2202,24 @@
     {
      "id": "native",
      "name": "LastWave Native Playlist & Album"
+    }
+   ]
+  },
+  {
+   "id": "artistmode",
+   "type": "choice",
+   "name": "Artist Page Style",
+   "description": "Native uses LastWave's full-bleed artist banner with smooth gradient fade",
+   "group": "Pages",
+   "default": "native",
+   "choices": [
+    {
+     "id": "native",
+     "name": "LastWave Native Full-Bleed (Recommended)"
+    },
+    {
+     "id": "custom",
+     "name": "Custom Rounded Card"
     }
    ]
   },
